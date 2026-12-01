@@ -11,7 +11,7 @@
                 @click="$emit('toggle')"
                 title="Collapse"
             >
-                <i class="fa-regular fa-angles-left" aria-hidden="true"></i>
+                <i class="fa-solid fa-angles-left" aria-hidden="true"></i>
             </button>
         </div>
 
@@ -26,7 +26,7 @@
             @dragleave="dragOverId === 'home' && (dragOverId = null)"
             @drop.prevent="onDrop($event, null)"
         >
-            <i class="fa-regular fa-house text-xs w-4 text-center" aria-hidden="true"></i>
+            <i class="fa-solid fa-house text-xs w-4 text-center" aria-hidden="true"></i>
             <span class="truncate grow">{{ trans('home') }}</span>
         </div>
 
@@ -53,7 +53,7 @@
                 </button>
                 <span v-else class="w-4 shrink-0"></span>
 
-                <i class="fa-regular fa-folder text-xs text-neutral-content shrink-0" aria-hidden="true"></i>
+                <i class="fa-solid fa-folder text-xs text-neutral-content shrink-0" aria-hidden="true"></i>
                 <span class="truncate grow">{{ node.name }}</span>
                 <span class="text-[11px] text-neutral-content tabular-nums">{{ node.items_count }}</span>
             </div>

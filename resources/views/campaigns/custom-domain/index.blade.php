@@ -71,19 +71,19 @@
         <x-box class="bg-base-100">
             <ul class="flex flex-col gap-2 text-sm">
                 <li class="flex items-center gap-2">
-                    <x-icon class="{{ $eligibility['tier'] ? 'fa-regular fa-check text-success-content' : 'fa-regular fa-xmark text-error-content' }}" />
+                    <x-icon class="{{ $eligibility['tier'] ? 'fa-solid fa-check text-success-content' : 'fa-solid fa-xmark text-error-content' }}" />
                     <span>{{ __('campaigns/custom-domain.requirements.tier') }}</span>
                 </li>
                 <li class="flex items-center gap-2">
-                    <x-icon class="{{ $eligibility['premium'] ? 'fa-regular fa-check text-success-content' : 'fa-regular fa-xmark text-error-content' }}" />
+                    <x-icon class="{{ $eligibility['premium'] ? 'fa-solid fa-check text-success-content' : 'fa-solid fa-xmark text-error-content' }}" />
                     <span>{{ __('campaigns/custom-domain.requirements.premium') }}</span>
                 </li>
                 <li class="flex items-center gap-2">
-                    <x-icon class="{{ $eligibility['visibility'] ? 'fa-regular fa-check text-success-content' : 'fa-regular fa-xmark text-error-content' }}" />
+                    <x-icon class="{{ $eligibility['visibility'] ? 'fa-solid fa-check text-success-content' : 'fa-solid fa-xmark text-error-content' }}" />
                     <span>{{ __('campaigns/custom-domain.requirements.visibility') }}</span>
                 </li>
                 <li class="flex items-center gap-2">
-                    <x-icon class="{{ $eligibility['single_campaign'] ? 'fa-regular fa-check text-success-content' : 'fa-regular fa-xmark text-error-content' }}" />
+                    <x-icon class="{{ $eligibility['single_campaign'] ? 'fa-solid fa-check text-success-content' : 'fa-solid fa-xmark text-error-content' }}" />
                     <span>
                         {{ __('campaigns/custom-domain.requirements.single_campaign') }}
                         @if (!$eligibility['single_campaign'] && $userDomain?->campaign !== null)
@@ -93,7 +93,7 @@
                 </li>
                 @if (!$eligibility['campaign_available'])
                     <li class="flex items-center gap-2">
-                        <x-icon class="fa-regular fa-xmark text-error" />
+                        <x-icon class="fa-solid fa-xmark text-error" />
                         <span>{{ __('campaigns/custom-domain.requirements.campaign_available') }}</span>
                     </li>
                 @endif

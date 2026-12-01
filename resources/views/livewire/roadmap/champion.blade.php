@@ -15,7 +15,7 @@
             title="{{ $isChampioned ? __('roadmap.champion.remove_tooltip') : __('roadmap.champion.tooltip') }}"
             class="inline-flex items-center gap-1.5 rounded-full px-2.5 py-1 text-xs font-medium transition cursor-pointer {{ $isChampioned ? 'bg-amber-400/20 text-amber-300 ring-1 ring-amber-300/60 hover:bg-amber-400/30' : 'bg-white/10 text-white/80 hover:bg-white/20 hover:text-white' }}"
         >
-            <i class="{{ $isChampioned ? 'fa-solid' : 'fa-regular' }} fa-gem" aria-hidden="true"></i>
+            <i class="{{ $isChampioned ? 'fa-solid' : 'fa-solid' }} fa-gem" aria-hidden="true"></i>
             <span>{{ $isChampioned ? __('roadmap.champion.active') : __('roadmap.champion.action') }}</span>
             @if ($count > 0)
                 <span>{{ \Illuminate\Support\Number::format($count) }}</span>

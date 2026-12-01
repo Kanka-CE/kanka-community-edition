@@ -8,7 +8,7 @@
                data-url="{{ route('entities.entity_assets.create', [$campaign, $entity, 'type' => \App\Enums\EntityAssetType::file]) }}"
                class="group flex items-start gap-3 p-4 rounded-lg bg-base-200/60 hover:bg-base-200 transition-colors text-left">
                 <span class="shrink-0 mt-0.5 text-primary">
-                    <x-icon class="fa-regular fa-upload fa-lg" />
+                    <x-icon class="fa-solid fa-upload fa-lg" />
                 </span>
                 <div>
                     <div class="font-medium text-base-content group-hover:text-primary transition-colors">
@@ -25,7 +25,7 @@
                data-url="{{ route('entities.entity_assets.create', [$campaign, $entity, 'type' => \App\Enums\EntityAssetType::link]) }}"
                class="group flex items-start gap-3 p-4 rounded-lg bg-base-200/60 hover:bg-base-200 transition-colors text-left">
                 <span class="shrink-0 mt-0.5 text-primary">
-                    <x-icon class="fa-regular fa-link fa-lg" />
+                    <x-icon class="fa-solid fa-link fa-lg" />
                 </span>
                 <div>
                     <div class="font-medium text-base-content group-hover:text-primary transition-colors">

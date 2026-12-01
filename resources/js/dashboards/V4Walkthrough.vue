@@ -5,7 +5,7 @@
     >
         <div class="flex items-start gap-3 pr-8 md:pr-0">
             <div class="size-10 rounded-xl bg-primary/10 text-primary flex items-center justify-center shrink-0">
-                <i class="fa-regular fa-sparkles text-lg" aria-hidden="true"></i>
+                <i class="fa-solid fa-sparkles text-lg" aria-hidden="true"></i>
             </div>
             <div class="flex flex-col gap-1">
                 <h2 class="text-base font-semibold m-0">{{ texts.title }}</h2>
@@ -38,7 +38,7 @@
             :disabled="isDismissing"
             @click="dismiss"
         >
-            <i class="fa-regular fa-xmark" aria-hidden="true"></i>
+            <i class="fa-solid fa-xmark" aria-hidden="true"></i>
         </button>
     </div>
 

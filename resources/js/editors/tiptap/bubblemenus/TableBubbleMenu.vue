@@ -110,8 +110,8 @@ const toggleHeaderRow = () => {
             :class="buttonClass(false)"
             :title="t('add_column_before', 'Add column left')"
         >
-            <i class="fa-regular fa-arrow-left text-[8px]" aria-hidden="true" />
-            <i class="fa-regular fa-table-columns" aria-hidden="true" />
+            <i class="fa-solid fa-arrow-left text-[8px]" aria-hidden="true" />
+            <i class="fa-solid fa-table-columns" aria-hidden="true" />
         </button>
         <button
             type="button"
@@ -119,8 +119,8 @@ const toggleHeaderRow = () => {
             :class="buttonClass(false)"
             :title="t('add_column_after', 'Add column right')"
         >
-            <i class="fa-regular fa-table-columns" aria-hidden="true" />
-            <i class="fa-regular fa-plus text-[8px]" aria-hidden="true" />
+            <i class="fa-solid fa-table-columns" aria-hidden="true" />
+            <i class="fa-solid fa-plus text-[8px]" aria-hidden="true" />
         </button>
         <button
             type="button"
@@ -128,8 +128,8 @@ const toggleHeaderRow = () => {
             :class="buttonClass(false)"
             :title="t('add_row_before', 'Add row above')"
         >
-            <i class="fa-regular fa-arrow-up text-[8px]" aria-hidden="true" />
-            <i class="fa-regular fa-table-rows" aria-hidden="true" />
+            <i class="fa-solid fa-arrow-up text-[8px]" aria-hidden="true" />
+            <i class="fa-solid fa-table-rows" aria-hidden="true" />
         </button>
         <button
             type="button"
@@ -137,8 +137,8 @@ const toggleHeaderRow = () => {
             :class="buttonClass(false)"
             :title="t('add_row_after', 'Add row below')"
         >
-            <i class="fa-regular fa-table-rows" aria-hidden="true" />
-            <i class="fa-regular fa-plus text-[8px]" aria-hidden="true" />
+            <i class="fa-solid fa-table-rows" aria-hidden="true" />
+            <i class="fa-solid fa-plus text-[8px]" aria-hidden="true" />
         </button>
         <button
             type="button"
@@ -146,8 +146,8 @@ const toggleHeaderRow = () => {
             :class="buttonClass(false)"
             :title="t('delete_column', 'Delete column')"
         >
-            <i class="fa-regular fa-table-columns" aria-hidden="true" />
-            <i class="fa-regular fa-minus text-[8px]" aria-hidden="true" />
+            <i class="fa-solid fa-table-columns" aria-hidden="true" />
+            <i class="fa-solid fa-minus text-[8px]" aria-hidden="true" />
         </button>
         <button
             type="button"
@@ -155,8 +155,8 @@ const toggleHeaderRow = () => {
             :class="buttonClass(false)"
             :title="t('delete_row', 'Delete row')"
         >
-            <i class="fa-regular fa-table-rows" aria-hidden="true" />
-            <i class="fa-regular fa-minus text-[8px]" aria-hidden="true" />
+            <i class="fa-solid fa-table-rows" aria-hidden="true" />
+            <i class="fa-solid fa-minus text-[8px]" aria-hidden="true" />
         </button>
         <button
             type="button"
@@ -164,7 +164,7 @@ const toggleHeaderRow = () => {
             :class="buttonClass(false)"
             :title="t('toggle_header_row', 'Toggle header row')"
         >
-            <i class="fa-regular fa-heading" aria-hidden="true" />
+            <i class="fa-solid fa-heading" aria-hidden="true" />
         </button>
 
         <span class="w-px h-4 bg-base-content/20 mx-1" />
@@ -176,7 +176,7 @@ const toggleHeaderRow = () => {
             :aria-pressed="hasBorderless"
             :title="t('toggle_borderless', 'Toggle borderless')"
         >
-            <i class="fa-regular fa-border-none" aria-hidden="true" />
+            <i class="fa-solid fa-border-none" aria-hidden="true" />
         </button>
         <button
             type="button"
@@ -184,7 +184,7 @@ const toggleHeaderRow = () => {
             :class="buttonClass(hasStriped)"
             :title="t('toggle_striped', 'Toggle striped')"
         >
-            <i class="fa-regular fa-bars" aria-hidden="true" />
+            <i class="fa-solid fa-bars" aria-hidden="true" />
         </button>
         <button
             type="button"
@@ -192,7 +192,7 @@ const toggleHeaderRow = () => {
             :class="buttonClass(hasLeft)"
             :title="t('align_left', 'Align left')"
         >
-            <i class="fa-regular fa-align-left" aria-hidden="true" />
+            <i class="fa-solid fa-align-left" aria-hidden="true" />
         </button>
         <button
             type="button"
@@ -200,7 +200,7 @@ const toggleHeaderRow = () => {
             :class="buttonClass(hasRight)"
             :title="t('align_right', 'Align right')"
         >
-            <i class="fa-regular fa-align-right" aria-hidden="true" />
+            <i class="fa-solid fa-align-right" aria-hidden="true" />
         </button>
 
         <span class="w-px h-4 bg-base-content/20 mx-1" />
@@ -211,7 +211,7 @@ const toggleHeaderRow = () => {
             class="hover:text-error-content px-2 py-1"
             :title="t('delete_table', 'Delete table')"
         >
-            <i class="fa-regular fa-trash" aria-hidden="true" />
+            <i class="fa-solid fa-trash" aria-hidden="true" />
         </button>
     </div>
 </template>

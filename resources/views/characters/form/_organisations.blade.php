@@ -56,7 +56,7 @@
     </div>
 
     <div class="rounded-lg border border-base-300 bg-base-200 p-6 text-center {{ $rows->isNotEmpty() ? 'hidden' : '' }}" data-membership-empty>
-        <x-icon class="fa-regular fa-building text-2xl text-neutral-content" />
+        <x-icon class="fa-solid fa-building text-2xl text-neutral-content" />
         <p class="mt-2 font-medium">{{ __('characters.organisations.form.empty_title') }}</p>
         <p class="mt-1 text-sm text-neutral-content">{{ __('characters.organisations.form.empty', ['organisations' => $plural]) }}</p>
     </div>

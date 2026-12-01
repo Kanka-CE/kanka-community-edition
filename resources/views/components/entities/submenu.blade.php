@@ -55,7 +55,7 @@
             <details class="entity-mobile-more">
                 <summary @class(['btn2 btn-ghost min-h-11! px-1.5! gap-1! cursor-pointer list-none [&::-webkit-details-marker]:hidden', 'bg-base-200! text-base-content!' => $moreItems->has($active)]) @if ($moreItems->has($active)) aria-current="true" @endif>
                     {{ __('crud.tabs.more') }}
-                    <x-icon class="fa-regular fa-chevron-down" />
+                    <x-icon class="fa-solid fa-chevron-down" />
                 </summary>
                 <div class="entity-mobile-more-links absolute left-0 top-full w-full max-w-88 mt-2 overflow-y-auto wrap-anywhere bg-base-100 rounded-lg shadow-lg border border-base-300 p-2 flex flex-col gap-0.5">
                     @foreach ($moreItems as $key => $menuItem)

@@ -321,7 +321,7 @@ onBeforeUnmount(() => {
                     class="btn2 btn-outline btn-sm"
                     @click="addingGroup = true"
                 >
-                    <i class="fa-regular fa-plus" aria-hidden="true"></i>
+                    <i class="fa-solid fa-plus" aria-hidden="true"></i>
                     {{ l.add_group }}
                 </button>
             </div>
@@ -338,7 +338,7 @@ onBeforeUnmount(() => {
         <!-- Empty State -->
         <div v-if="isEmptyState" class="rounded-lg bg-box shadow-xs p-8 text-center flex flex-col items-center gap-3">
             <span class="w-12 h-12 rounded-full bg-base-200 flex items-center justify-center text-neutral-content">
-                <i class="fa-regular fa-users text-xl" aria-hidden="true"></i>
+                <i class="fa-solid fa-users text-xl" aria-hidden="true"></i>
             </span>
             <div class="max-w-md">
                 <p class="font-medium">{{ l.empty }}</p>
@@ -346,11 +346,11 @@ onBeforeUnmount(() => {
             </div>
             <div v-if="editable" class="flex flex-wrap items-center justify-center gap-2 mt-1">
                 <button type="button" class="btn2 btn-primary btn-sm" @click="picker = null">
-                    <i class="fa-regular fa-plus" aria-hidden="true"></i>
+                    <i class="fa-solid fa-plus" aria-hidden="true"></i>
                     {{ l.add_many }}
                 </button>
                 <button type="button" class="btn2 btn-outline btn-sm" @click="addingGroup = true">
-                    <i class="fa-regular fa-folder-plus" aria-hidden="true"></i>
+                    <i class="fa-solid fa-folder-plus" aria-hidden="true"></i>
                     {{ l.add_group }}
                 </button>
             </div>
@@ -385,7 +385,7 @@ onBeforeUnmount(() => {
                             class="group-drag-handle touch-none cursor-grab active:cursor-grabbing text-neutral-content hover:text-base-content p-1"
                             :title="l.drag_to_reorder"
                         >
-                            <i class="fa-regular fa-grip-dots-vertical" aria-hidden="true"></i>
+                            <i class="fa-solid fa-grip-dots-vertical" aria-hidden="true"></i>
                         </span>
 
                         <button
@@ -395,12 +395,12 @@ onBeforeUnmount(() => {
                             :aria-label="collapsedGroups[group.key] ? l.expand_group : l.collapse_group"
                             @click="toggleGroupCollapse(group.key)"
                         >
-                            <i class="fa-regular" :class="collapsedGroups[group.key] ? 'fa-chevron-right' : 'fa-chevron-down'" aria-hidden="true"></i>
+                            <i class="fa-solid" :class="collapsedGroups[group.key] ? 'fa-chevron-right' : 'fa-chevron-down'" aria-hidden="true"></i>
                         </button>
 
                         <div v-if="editable" class="clr-field event-group-colour relative h-7 w-7 shrink-0 rounded-full border border-base-300 bg-base-100 flex! items-center justify-center">
                             <span v-if="group.colour" class="block w-4 h-4 rounded-full pointer-events-none" :style="{ backgroundColor: group.colour }" aria-hidden="true"></span>
-                            <i v-else class="fa-regular fa-palette text-xs pointer-events-none text-neutral-content" aria-hidden="true"></i>
+                            <i v-else class="fa-solid fa-palette text-xs pointer-events-none text-neutral-content" aria-hidden="true"></i>
                             <input
                                 type="text"
                                 :value="group.colour || ''"
@@ -449,7 +449,7 @@ onBeforeUnmount(() => {
                             class="btn2 btn-outline btn-xs"
                             @click="picker = picker === group.key ? undefined : group.key"
                         >
-                            <i class="fa-regular fa-plus" aria-hidden="true"></i>
+                            <i class="fa-solid fa-plus" aria-hidden="true"></i>
                             {{ l.add_many }}
                         </button>
 
@@ -461,7 +461,7 @@ onBeforeUnmount(() => {
                                 :aria-expanded="openGroupMenuKey === group.key"
                                 @click.stop="openParticipantMenuId = null; openGroupMenuKey = openGroupMenuKey === group.key ? null : group.key"
                             >
-                                <i class="fa-regular fa-ellipsis-vertical" aria-hidden="true"></i>
+                                <i class="fa-solid fa-ellipsis-vertical" aria-hidden="true"></i>
                             </button>
                             <div
                                 v-if="openGroupMenuKey === group.key"
@@ -469,19 +469,19 @@ onBeforeUnmount(() => {
                                 role="menu"
                             >
                                 <button type="button" class="flex items-center gap-2 rounded px-2.5 py-1.5 text-left hover:bg-base-200" role="menuitem" @click="startEditGroup(group)">
-                                    <i class="fa-regular fa-pen w-4 text-center text-neutral-content" aria-hidden="true"></i>
+                                    <i class="fa-solid fa-pen w-4 text-center text-neutral-content" aria-hidden="true"></i>
                                     {{ l.edit_group }}
                                 </button>
                                 <button v-if="groupIndex > 0" type="button" class="flex items-center gap-2 rounded px-2.5 py-1.5 text-left hover:bg-base-200" role="menuitem" @click="moveGroup(group.key, -1)">
-                                    <i class="fa-regular fa-arrow-up w-4 text-center text-neutral-content" aria-hidden="true"></i>
+                                    <i class="fa-solid fa-arrow-up w-4 text-center text-neutral-content" aria-hidden="true"></i>
                                     {{ l.move_up }}
                                 </button>
                                 <button v-if="groupIndex < state.groups.length - 1" type="button" class="flex items-center gap-2 rounded px-2.5 py-1.5 text-left hover:bg-base-200" role="menuitem" @click="moveGroup(group.key, 1)">
-                                    <i class="fa-regular fa-arrow-down w-4 text-center text-neutral-content" aria-hidden="true"></i>
+                                    <i class="fa-solid fa-arrow-down w-4 text-center text-neutral-content" aria-hidden="true"></i>
                                     {{ l.move_down }}
                                 </button>
                                 <button type="button" class="flex items-center gap-2 rounded px-2.5 py-1.5 text-left text-error-content hover:bg-base-200" role="menuitem" @click="requestDeleteGroup(group)">
-                                    <i class="fa-regular fa-trash-can w-4 text-center" aria-hidden="true"></i>
+                                    <i class="fa-solid fa-trash-can w-4 text-center" aria-hidden="true"></i>
                                     {{ l.delete_group }}
                                 </button>
                             </div>
@@ -592,7 +592,7 @@ onBeforeUnmount(() => {
                     class="btn2 btn-outline btn-xs"
                     @click="picker = picker === null ? undefined : null"
                 >
-                    <i class="fa-regular fa-plus" aria-hidden="true"></i>
+                    <i class="fa-solid fa-plus" aria-hidden="true"></i>
                     {{ l.add_many }}
                 </button>
             </div>
@@ -649,7 +649,7 @@ onBeforeUnmount(() => {
 
         <div v-else-if="editable && !isEmptyState && state.groups.length" class="flex justify-start">
             <button type="button" class="btn2 btn-ghost btn-sm text-neutral-content" @click="picker = null">
-                <i class="fa-regular fa-plus" aria-hidden="true"></i>
+                <i class="fa-solid fa-plus" aria-hidden="true"></i>
                 {{ l.other }}
             </button>
         </div>

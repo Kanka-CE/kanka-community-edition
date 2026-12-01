@@ -72,7 +72,7 @@
                                     <div class="flex items-center gap-2 min-w-0">
                                         @if (!empty($row['icon']))
                                             <span class="size-8 shrink-0 rounded-lg border border-base-300 flex items-center justify-center">
-                                                <i class="{{ str_contains($row['icon'], ' ') ? $row['icon'] : 'fa-regular ' . $row['icon'] }}" aria-hidden="true"></i>
+                                                <i class="{{ str_contains($row['icon'], ' ') ? $row['icon'] : 'fa-solid ' . $row['icon'] }}" aria-hidden="true"></i>
                                             </span>
                                         @endif
                                         <span class="font-medium truncate">{{ $row['label'] ?? $row['key'] ?? '' }}</span>

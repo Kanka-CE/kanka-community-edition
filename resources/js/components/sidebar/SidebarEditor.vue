@@ -8,7 +8,7 @@
                     {{ i18n.section }}
                 </button>
                 <button type="button" class="btn2 btn-sm btn-ghost" @click="toggleCollapseAll">
-                    <i class="fa-solid" :class="allCollapsed ? 'fa-angles-down' : 'fa-angles-up'" aria-hidden="true"></i>
+                    <i class="fa-solid" :class="allCollapsed ? 'fa-angle-down' : 'fa-angles-up'" aria-hidden="true"></i>
                     {{ allCollapsed ? i18n.expandAll : i18n.collapseAll }}
                 </button>
             </div>
@@ -34,7 +34,7 @@
                         class="w-full text-left px-3 py-2 rounded text-sm hover:bg-base-200 flex items-center gap-2"
                         @click="applyTemplate(config.defaultLayout)"
                     >
-                        <i class="fa-regular fa-copy w-4 text-center text-neutral-content" aria-hidden="true"></i>
+                        <i class="fa-solid fa-copy w-4 text-center text-neutral-content" aria-hidden="true"></i>
                         <span class="truncate">{{ i18n.copy }}</span>
                     </button>
                     <button
@@ -44,7 +44,7 @@
                         class="w-full text-left px-3 py-2 rounded text-sm hover:bg-base-200 flex items-center gap-2"
                         @click="applyTemplate({ items: source.items })"
                     >
-                        <i class="fa-regular fa-clone w-4 text-center text-neutral-content" aria-hidden="true"></i>
+                        <i class="fa-solid fa-clone w-4 text-center text-neutral-content" aria-hidden="true"></i>
                         <span class="truncate">{{ i18n.copyFromRole.replace(':role', source.label) }}</span>
                     </button>
                     <button
@@ -62,7 +62,7 @@
                             class="w-full text-left px-3 py-2 rounded text-sm hover:bg-error/10 text-error flex items-center gap-2"
                             @click="openResetDialog"
                         >
-                            <i class="fa-regular fa-trash-can w-4 text-center" aria-hidden="true"></i>
+                            <i class="fa-solid fa-trash-can w-4 text-center" aria-hidden="true"></i>
                             <span class="truncate">{{ config.resetLabel }}</span>
                         </button>
                     </template>
@@ -204,7 +204,7 @@
                         :class="railTab === 'preview' ? 'bg-base-100 text-base-content shadow-xs' : 'text-neutral-content hover:text-base-content'"
                         @click="railTab = 'preview'"
                     >
-                        <i class="fa-regular fa-eye text-[11px]" aria-hidden="true"></i>
+                        <i class="fa-solid fa-eye text-[11px]" aria-hidden="true"></i>
                         <span>{{ i18n.tabPreview }}</span>
                     </button>
                 </div>
@@ -252,7 +252,7 @@
                                     <span class="grow truncate">{{ entry.label }}</span>
                                     <i
                                         v-if="inaccessible[entry.id]"
-                                        class="fa-regular fa-eye-slash text-warning text-xs shrink-0"
+                                        class="fa-solid fa-eye-slash text-warning text-xs shrink-0"
                                         :title="i18n.inaccessiblePermission.replace(':role', config.targetLabel)"
                                     ></i>
                                     <button
@@ -293,7 +293,7 @@
                                     </span>
                                     <span class="grow truncate">{{ entry.label }}</span>
                                     <Tippy v-if="entry.duplicates_category" :interactive="true" theme="kanka">
-                                        <i class="fa-regular fa-clone text-warning text-xs shrink-0 cursor-help"></i>
+                                        <i class="fa-solid fa-clone text-warning text-xs shrink-0 cursor-help"></i>
                                         <template #content>
                                             <div class="flex flex-col gap-1.5 p-1 text-xs max-w-60">
                                                 <p class="mb-0">{{ i18n.duplicateCategoryHelp }}</p>
@@ -302,7 +302,7 @@
                                                     :href="config.bookmarksUrl"
                                                     class="text-link inline-flex items-center gap-1 font-medium"
                                                 >
-                                                    <i class="fa-regular fa-bookmark" aria-hidden="true"></i>
+                                                    <i class="fa-solid fa-book-bookmark" aria-hidden="true"></i>
                                                     <span>{{ i18n.manageBookmarks }}</span>
                                                 </a>
                                             </div>
@@ -310,7 +310,7 @@
                                     </Tippy>
                                     <i
                                         v-if="inaccessible[entry.id]"
-                                        class="fa-regular fa-eye-slash text-warning text-xs shrink-0"
+                                        class="fa-solid fa-eye-slash text-warning text-xs shrink-0"
                                         :title="inaccessible[entry.id] === 'private' ? i18n.inaccessiblePrivate : i18n.inaccessiblePermission.replace(':role', config.targetLabel)"
                                     ></i>
                                     <button
@@ -372,7 +372,7 @@
                     :disabled="saving || (!dirty && hasCustomLayout)"
                     @click="save"
                 >
-                    <i v-if="saving" class="fa-solid fa-spinner fa-spin" aria-hidden="true"></i>
+                    <i v-if="saving" class="fa-solid fa-spinner fa-spinner" aria-hidden="true"></i>
                     <i v-else class="fa-solid fa-floppy-disk" aria-hidden="true"></i>
                     {{ saving ? i18n.saving : i18n.save }}
                 </button>

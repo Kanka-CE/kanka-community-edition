@@ -82,7 +82,7 @@ const buildCommands = (callbacks: SlashCommandCallbacks): SlashCommandItem[] => 
     ...(import.meta.env.DEV ? [{
         title: 'Lorem',
         description: 'Insert two paragraphs of placeholder text',
-        icon: 'fa-regular fa-file-lines',
+        icon: 'fa-solid fa-file-lines',
         searchTerms: ['lorem', 'ipsum', 'placeholder'],
         command: (editor: Editor) => {
             editor.chain().focus().insertContent([
@@ -100,7 +100,7 @@ const buildCommands = (callbacks: SlashCommandCallbacks): SlashCommandItem[] => 
     {
         title: t('slash_help_title', 'Help'),
         description: t('slash_help_desc', 'Open the editor documentation'),
-        icon: 'fa-regular fa-question-circle',
+        icon: 'fa-solid fa-question-circle',
         searchTerms: ['docs', 'documentation', 'guide'],
         command: () => {
             window.open('https://docs.kanka.io/en/latest/advanced/tiptap.html', '_blank', 'noopener,noreferrer')
@@ -109,7 +109,7 @@ const buildCommands = (callbacks: SlashCommandCallbacks): SlashCommandItem[] => 
     {
         title: t('slash_source_title', 'Source'),
         description: t('slash_source_desc', 'Edit raw HTML source'),
-        icon: 'fa-regular fa-code',
+        icon: 'fa-solid fa-code',
         command: () => {
             callbacks.onSourceMode?.()
         },
@@ -117,7 +117,7 @@ const buildCommands = (callbacks: SlashCommandCallbacks): SlashCommandItem[] => 
     {
         title: t('slash_fullscreen_title', 'Fullscreen'),
         description: t('slash_fullscreen_desc', 'Toggle fullscreen mode'),
-        icon: 'fa-regular fa-expand',
+        icon: 'fa-solid fa-expand',
         searchTerms: ['expand', 'maximize', 'zen'],
         command: () => {
             callbacks.onFullscreen?.()
@@ -126,7 +126,7 @@ const buildCommands = (callbacks: SlashCommandCallbacks): SlashCommandItem[] => 
     {
         title: t('slash_toc_title', 'Table of Contents'),
         description: t('slash_toc_desc', 'Insert a table of contents placeholder'),
-        icon: 'fa-regular fa-list-tree',
+        icon: 'fa-solid fa-list-tree',
         searchTerms: ['toc', 'contents', 'index'],
         command: (editor: Editor) => {
             editor.chain().focus().insertContent('<p>{table-of-contents}</p>').run()
@@ -136,7 +136,7 @@ const buildCommands = (callbacks: SlashCommandCallbacks): SlashCommandItem[] => 
         {
             title: t('slash_gallery_title', 'Gallery'),
             description: t('slash_gallery_desc', 'Insert an image from gallery'),
-            icon: 'fa-regular fa-images',
+            icon: 'fa-solid fa-images',
             searchTerms: ['image', 'photo', 'picture', 'media'],
             command: (editor: Editor) => {
                 editor.commands.openGallery()
@@ -145,7 +145,7 @@ const buildCommands = (callbacks: SlashCommandCallbacks): SlashCommandItem[] => 
         {
             title: t('slash_upload_title', 'Insert Media'),
             description: t('slash_upload_desc', 'Upload an image from your device'),
-            icon: 'fa-regular fa-upload',
+            icon: 'fa-solid fa-upload',
             searchTerms: ['image', 'photo', 'picture', 'media', 'upload', 'file'],
             command: (editor: Editor) => {
                 editor.commands.uploadMedia()
@@ -155,7 +155,7 @@ const buildCommands = (callbacks: SlashCommandCallbacks): SlashCommandItem[] => 
     {
         title: t('slash_image_url_title', 'Image from URL'),
         description: t('slash_image_url_desc', 'Insert an image from an external URL'),
-        icon: 'fa-regular fa-image',
+        icon: 'fa-solid fa-image',
         searchTerms: ['image', 'url', 'link', 'photo', 'picture'],
         command: () => {
             callbacks.onOpenImageUrl?.()
@@ -164,7 +164,7 @@ const buildCommands = (callbacks: SlashCommandCallbacks): SlashCommandItem[] => 
     {
         title: t('slash_embed_title', 'Embed'),
         description: t('slash_embed_desc', 'Insert an iframe or video embed'),
-        icon: 'fa-regular fa-photo-film',
+        icon: 'fa-solid fa-photo-film',
         searchTerms: ['iframe', 'video', 'youtube', 'spotify'],
         command: () => {
             callbacks.onOpenEmbed?.()
@@ -173,7 +173,7 @@ const buildCommands = (callbacks: SlashCommandCallbacks): SlashCommandItem[] => 
     {
         title: t('slash_table_title', 'Table'),
         description: t('slash_table_desc', 'Insert a table'),
-        icon: 'fa-regular fa-table',
+        icon: 'fa-solid fa-table',
         command: (editor: Editor) => {
             editor
                 .chain()
@@ -185,7 +185,7 @@ const buildCommands = (callbacks: SlashCommandCallbacks): SlashCommandItem[] => 
     {
         title: t('slash_h1_title', 'Heading 1'),
         description: t('slash_h1_desc', 'Huge heading'),
-        icon: 'fa-regular fa-heading',
+        icon: 'fa-solid fa-heading',
         command: (editor: Editor) => {
             editor.chain().focus().toggleHeading({ level: 1 }).run()
         },
@@ -193,7 +193,7 @@ const buildCommands = (callbacks: SlashCommandCallbacks): SlashCommandItem[] => 
     {
         title: t('slash_h2_title', 'Heading 2'),
         description: t('slash_h2_desc', 'Large heading'),
-        icon: 'fa-regular fa-heading',
+        icon: 'fa-solid fa-heading',
         command: (editor: Editor) => {
             editor.chain().focus().toggleHeading({ level: 2 }).run()
         },
@@ -201,7 +201,7 @@ const buildCommands = (callbacks: SlashCommandCallbacks): SlashCommandItem[] => 
     {
         title: t('slash_h3_title', 'Heading 3'),
         description: t('slash_h3_desc', 'Medium heading'),
-        icon: 'fa-regular fa-heading',
+        icon: 'fa-solid fa-heading',
         command: (editor: Editor) => {
             editor.chain().focus().toggleHeading({ level: 3 }).run()
         },
@@ -209,7 +209,7 @@ const buildCommands = (callbacks: SlashCommandCallbacks): SlashCommandItem[] => 
     {
         title: t('slash_bullet_title', 'Bullet List'),
         description: t('slash_bullet_desc', 'Create a bullet list'),
-        icon: 'fa-regular fa-list-ul',
+        icon: 'fa-solid fa-list-ul',
         command: (editor: Editor) => {
             editor.chain().focus().toggleBulletList().run()
         },
@@ -217,7 +217,7 @@ const buildCommands = (callbacks: SlashCommandCallbacks): SlashCommandItem[] => 
     {
         title: t('slash_ordered_title', 'Numbered List'),
         description: t('slash_ordered_desc', 'Create a numbered list'),
-        icon: 'fa-regular fa-list-ol',
+        icon: 'fa-solid fa-list-ol',
         command: (editor: Editor) => {
             editor.chain().focus().toggleOrderedList().run()
         },
@@ -225,7 +225,7 @@ const buildCommands = (callbacks: SlashCommandCallbacks): SlashCommandItem[] => 
     {
         title: t('slash_task_title', 'Task List'),
         description: t('slash_task_desc', 'Create a checklist'),
-        icon: 'fa-regular fa-square-check',
+        icon: 'fa-solid fa-square-check',
         searchTerms: ['checkbox', 'checklist', 'todo', 'task'],
         command: (editor: Editor) => {
             editor.chain().focus().toggleTaskList().run()
@@ -234,7 +234,7 @@ const buildCommands = (callbacks: SlashCommandCallbacks): SlashCommandItem[] => 
     {
         title: t('slash_quote_title', 'Quote'),
         description: t('slash_quote_desc', 'Insert a quote block'),
-        icon: 'fa-regular fa-quote-right',
+        icon: 'fa-solid fa-quote-right',
         command: (editor: Editor) => {
             editor.chain().focus().toggleBlockquote().run()
         },
@@ -242,7 +242,7 @@ const buildCommands = (callbacks: SlashCommandCallbacks): SlashCommandItem[] => 
     {
         title: t('slash_code_title', 'Code Block'),
         description: t('slash_code_desc', 'Insert a code block'),
-        icon: 'fa-regular fa-code',
+        icon: 'fa-solid fa-code',
         command: (editor: Editor) => {
             editor.chain().focus().toggleCodeBlock().run()
         },
@@ -250,7 +250,7 @@ const buildCommands = (callbacks: SlashCommandCallbacks): SlashCommandItem[] => 
     {
         title: t('slash_hr_title', 'Horizontal Rule'),
         description: t('slash_hr_desc', 'Insert a divider'),
-        icon: 'fa-regular fa-minus',
+        icon: 'fa-solid fa-minus',
         command: (editor: Editor) => {
             editor.chain().focus().setHorizontalRule().run()
         },

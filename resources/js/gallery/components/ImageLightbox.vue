@@ -17,13 +17,13 @@
 
             <div class="flex items-center gap-2 shrink-0">
                 <button type="button" class="btn2 btn-ghost btn-sm text-white" @click="zoomed = !zoomed" :title="zoomed ? 'Fit' : 'Zoom'">
-                    <i :class="zoomed ? 'fa-regular fa-magnifying-glass-minus' : 'fa-regular fa-magnifying-glass-plus'" aria-hidden="true"></i>
+                    <i :class="zoomed ? 'fa-solid fa-magnifying-glass-minus' : 'fa-solid fa-magnifying-glass-plus'" aria-hidden="true"></i>
                 </button>
                 <button type="button" class="btn2 btn-ghost btn-sm text-white" @click="$emit('copy-url', file)" :title="trans('copy_url')">
-                    <i class="fa-regular fa-link" aria-hidden="true"></i>
+                    <i class="fa-solid fa-link" aria-hidden="true"></i>
                 </button>
                 <a :href="file.link" :download="file.name" class="btn2 btn-ghost btn-sm text-white" :title="trans('download')">
-                    <i class="fa-regular fa-download" aria-hidden="true"></i>
+                    <i class="fa-solid fa-download" aria-hidden="true"></i>
                 </a>
                 <button type="button" class="btn2 btn-ghost btn-sm text-white" @click="$emit('close')" aria-label="Close">
                     <i class="fa-solid fa-xmark text-lg" aria-hidden="true"></i>

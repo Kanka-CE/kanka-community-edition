@@ -11,11 +11,11 @@
 
         <div class="flex items-center gap-1.5 flex-wrap">
             <button type="button" class="btn2 btn-default btn-sm" @click="$emit('open-bulk-update')">
-                <i class="fa-regular fa-folder-arrow-up" aria-hidden="true"></i>
+                <i class="fa-solid fa-folder-arrow-up" aria-hidden="true"></i>
                 <span>{{ trans('move_to') }}</span>
             </button>
             <button type="button" class="btn2 btn-error btn-sm" @click="$emit('delete-selected')">
-                <i class="fa-regular fa-trash-can" aria-hidden="true"></i>
+                <i class="fa-solid fa-trash-can" aria-hidden="true"></i>
                 <span>{{ trans('remove') }}</span>
             </button>
             <button type="button" class="btn2 btn-ghost btn-sm" @click="$emit('clear')">

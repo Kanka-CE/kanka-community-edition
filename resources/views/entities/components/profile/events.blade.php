@@ -40,8 +40,8 @@ $totalParticipants = $visibleGroups->sum(fn ($group) => $group->participants->co
             <span class="flex items-center gap-1.5 shrink-0">
                 <span class="text-xs font-medium text-neutral-content bg-base-200 px-1.5 py-0.5 rounded-full">{{ $totalParticipants }}</span>
                 <span class="text-xs">
-                    <x-icon class="fa-regular fa-chevron-up icon-show transition-transform duration-200 group-hover:-translate-y-0.5" />
-                    <x-icon class="fa-regular fa-chevron-down icon-hide transition-transform duration-200 group-hover:translate-y-0.5" />
+                    <x-icon class="fa-solid fa-chevron-up icon-show transition-transform duration-200 group-hover:-translate-y-0.5" />
+                    <x-icon class="fa-solid fa-chevron-down icon-hide transition-transform duration-200 group-hover:translate-y-0.5" />
                 </span>
             </span>
         </button>

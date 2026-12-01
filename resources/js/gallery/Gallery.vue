@@ -1,6 +1,6 @@
 <template>
     <div v-if="!initiated" class="text-center text-4xl p-8">
-        <i class="fa-solid fa-spinner fa-spin" aria-label="Loading"></i>
+        <i class="fa-solid fa-spinner fa-spinner" aria-label="Loading"></i>
     </div>
 
     <div
@@ -17,7 +17,7 @@
                 v-if="osDragging && setup?.acl.upload"
                 class="fixed inset-0 z-[1120] bg-primary/15 backdrop-blur-[2px] border-4 border-dashed border-primary rounded-2xl m-3 flex flex-col items-center justify-center gap-3 pointer-events-none"
             >
-                <i class="fa-regular fa-cloud-arrow-up text-5xl text-primary" aria-hidden="true"></i>
+                <i class="fa-solid fa-cloud-arrow-up text-5xl text-primary" aria-hidden="true"></i>
                 <p class="text-lg font-semibold text-base-content">
                     {{ trans('drop_to_upload') }}
                     <span v-if="currentFolder" class="text-primary">({{ currentFolder.name }})</span>
@@ -103,7 +103,7 @@
                     @dragleave="breadcrumbDragOver === 'home' && (breadcrumbDragOver = null)"
                     @drop.prevent="onBreadcrumbDrop($event, null)"
                 >
-                    <i class="fa-regular fa-house text-xs" aria-hidden="true"></i>
+                    <i class="fa-solid fa-house text-xs" aria-hidden="true"></i>
                     <span>{{ trans('home') }}</span>
                 </button>
 
@@ -156,7 +156,7 @@
 
             <div class="flex-1 min-w-0 flex flex-col gap-3">
                 <div v-if="loading" class="bg-base-100 rounded-xl p-12 text-center text-3xl shadow-sm">
-                    <i class="fa-solid fa-spinner fa-spin" aria-label="Loading"></i>
+                    <i class="fa-solid fa-spinner fa-spinner" aria-label="Loading"></i>
                 </div>
 
                 <template v-else-if="setup">
@@ -286,7 +286,7 @@
             <header class="flex items-center justify-between p-4 md:p-5">
                 <h4 class="text-lg font-medium">{{ trans('new_folder') }}</h4>
                 <button type="button" class="text-base-content cursor-pointer" @click="newFolderDialogRef?.close()" aria-label="Close">
-                    <i class="fa-regular fa-circle-xmark text-lg" aria-hidden="true"></i>
+                    <i class="fa-solid fa-circle-xmark text-lg" aria-hidden="true"></i>
                 </button>
             </header>
             <article class="px-4 md:px-6 pb-4 flex flex-col gap-3 text-sm">
@@ -304,7 +304,7 @@
             <footer class="px-4 md:px-6 py-3 flex justify-end gap-2">
                 <button type="button" class="btn2 btn-default btn-sm" @click="newFolderDialogRef?.close()">{{ trans('cancel') }}</button>
                 <button type="button" class="btn2 btn-primary btn-sm" :disabled="creatingFolder || !newFolderName.trim()" @click="createFolder">
-                    <i v-if="creatingFolder" class="fa-solid fa-spinner fa-spin" aria-hidden="true"></i>
+                    <i v-if="creatingFolder" class="fa-solid fa-spinner fa-spinner" aria-hidden="true"></i>
                     <span>{{ trans('create') }}</span>
                 </button>
             </footer>
@@ -315,7 +315,7 @@
             <header class="flex items-center justify-between p-4 md:p-5">
                 <h4 class="text-lg font-medium">{{ trans('update') }} ({{ selectedFiles.length }})</h4>
                 <button type="button" class="text-base-content cursor-pointer" @click="bulkUpdateDialogRef?.close()" aria-label="Close">
-                    <i class="fa-regular fa-circle-xmark text-lg" aria-hidden="true"></i>
+                    <i class="fa-solid fa-circle-xmark text-lg" aria-hidden="true"></i>
                 </button>
             </header>
             <article class="px-4 md:px-6 pb-4 flex flex-col gap-3 text-sm" v-if="setup">
@@ -338,7 +338,7 @@
             <footer class="px-4 md:px-6 py-3 flex justify-end gap-2">
                 <button type="button" class="btn2 btn-default btn-sm" @click="bulkUpdateDialogRef?.close()">{{ trans('cancel') }}</button>
                 <button type="button" class="btn2 btn-primary btn-sm" :disabled="bulkUpdating" @click="submitBulkUpdate">
-                    <i v-if="bulkUpdating" class="fa-solid fa-spinner fa-spin" aria-hidden="true"></i>
+                    <i v-if="bulkUpdating" class="fa-solid fa-spinner fa-spinner" aria-hidden="true"></i>
                     <span>{{ trans('change') }}</span>
                 </button>
             </footer>
@@ -349,7 +349,7 @@
             <header class="flex items-center justify-between p-4 md:p-5">
                 <h4 class="text-lg font-medium">{{ trans('upload_url_title') }}</h4>
                 <button type="button" class="text-base-content cursor-pointer" @click="urlDialogRef?.close()" aria-label="Close">
-                    <i class="fa-regular fa-circle-xmark text-lg" aria-hidden="true"></i>
+                    <i class="fa-solid fa-circle-xmark text-lg" aria-hidden="true"></i>
                 </button>
             </header>
             <article class="px-4 md:px-6 pb-4 flex flex-col gap-2 text-sm">
@@ -367,7 +367,7 @@
             <footer class="px-4 md:px-6 py-3 flex justify-end gap-2">
                 <button type="button" class="btn2 btn-default btn-sm" @click="urlDialogRef?.close()">{{ trans('cancel') }}</button>
                 <button type="button" class="btn2 btn-primary btn-sm" :disabled="uploadingUrl || !urlUploadValue.trim()" @click="submitUrlUpload">
-                    <i v-if="uploadingUrl" class="fa-solid fa-spinner fa-spin" aria-hidden="true"></i>
+                    <i v-if="uploadingUrl" class="fa-solid fa-spinner fa-spinner" aria-hidden="true"></i>
                     <span>{{ trans('upload_url') }}</span>
                 </button>
             </footer>

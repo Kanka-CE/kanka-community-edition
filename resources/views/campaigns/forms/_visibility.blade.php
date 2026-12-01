@@ -77,7 +77,7 @@ $visibilityLocked = isset($campaign) && $campaign && $campaign->flags()->where('
     @if (isset($campaign))
         <x-helper>
             <p>
-                <x-icon class="fa-regular fa-circle-info" />
+                <x-icon class="fa-solid fa-circle-info" />
                 {!! __('campaigns/public.helpers.permissions', ['public' => '<a href="' . route('campaigns.campaign_roles.public', $campaign). '" class="text-link">' .  __('campaigns.members.roles.public') . '</a>']) !!}
                 <a href="https://www.youtube.com/watch?v=VpY_D2PAguM" target="_blank" class="text-link">
                     {{ __('general.tutorial') }} <x-icon class="link" />

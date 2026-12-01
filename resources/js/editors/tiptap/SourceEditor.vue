@@ -211,7 +211,7 @@ const exitSourceMode = () => {
                     class="btn btn-xs btn-ghost"
                     :title="isFullscreen ? t('exit_fullscreen', 'Exit fullscreen') : t('fullscreen', 'Fullscreen')"
                 >
-                    <i class="fa-regular" :class="isFullscreen ? 'fa-compress' : 'fa-expand'" aria-hidden="true" />
+                    <i class="fa-solid" :class="isFullscreen ? 'fa-compress' : 'fa-expand'" aria-hidden="true" />
                 </button>
                 <button
                     type="button"
@@ -219,7 +219,7 @@ const exitSourceMode = () => {
                     class="btn btn-xs btn-ghost"
                     :title="t('visual_editor', 'Visual Editor')"
                 >
-                    <i class="fa-regular fa-eye" aria-hidden="true" />
+                    <i class="fa-solid fa-eye" aria-hidden="true" />
                     {{ t('visual_editor', 'Visual Editor') }}
                 </button>
             </div>

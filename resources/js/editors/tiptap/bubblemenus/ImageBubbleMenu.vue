@@ -74,7 +74,7 @@ const getImageFloat = (): 'left' | 'right' | null => {
                 :class="buttonClass(getImageWidth() === null && editor.getAttributes('image').width == null)"
                 :title="t('reset_width', 'Reset size')"
             >
-                <i class="fa-regular fa-undo" aria-hidden="true" />
+                <i class="fa-solid fa-undo" aria-hidden="true" />
             </button>
         </div>
         <!-- Float controls -->
@@ -85,7 +85,7 @@ const getImageFloat = (): 'left' | 'right' | null => {
                 :class="buttonClass(getImageFloat() === 'left')"
                 :title="t('float_left', 'Float left')"
             >
-                <i class="fa-regular fa-align-left" aria-hidden="true" />
+                <i class="fa-solid fa-align-left" aria-hidden="true" />
             </button>
             <button
                 type="button"
@@ -93,7 +93,7 @@ const getImageFloat = (): 'left' | 'right' | null => {
                 :class="buttonClass(getImageFloat() === 'right')"
                 :title="t('float_right', 'Float right')"
             >
-                <i class="fa-regular fa-align-right" aria-hidden="true" />
+                <i class="fa-solid fa-align-right" aria-hidden="true" />
             </button>
             <button
                 type="button"
@@ -101,7 +101,7 @@ const getImageFloat = (): 'left' | 'right' | null => {
                 :class="buttonClass(getImageFloat() === null)"
                 :title="t('float_none', 'No float')"
             >
-                <i class="fa-regular fa-align-justify" aria-hidden="true" />
+                <i class="fa-solid fa-align-justify" aria-hidden="true" />
             </button>
         </div>
         <!-- Edit attributes -->
@@ -111,7 +111,7 @@ const getImageFloat = (): 'left' | 'right' | null => {
             :class="buttonClass(false)"
             :title="t('edit_image', 'Edit image')"
         >
-            <i class="fa-regular fa-pen-to-square" aria-hidden="true" />
+            <i class="fa-solid fa-pen-to-square" aria-hidden="true" />
         </button>
         <!-- Delete -->
         <button
@@ -120,7 +120,7 @@ const getImageFloat = (): 'left' | 'right' | null => {
             class="hover:text-error-content px-2 py-1"
             :title="t('delete_image', 'Delete image')"
         >
-            <i class="fa-regular fa-trash" aria-hidden="true" />
+            <i class="fa-solid fa-trash" aria-hidden="true" />
         </button>
     </div>
 </template>

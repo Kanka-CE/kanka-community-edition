@@ -171,7 +171,7 @@ test('default button toggles on and off and keeps exclusivity across rows', () =
     assert.equal(first.inputs.is_default.value, '0')
     assert.equal(second.inputs.is_default.value, '0')
     assert.equal(second.buttons.default.attrs['aria-pressed'], 'false')
-    assert.equal(second.defaultIcon.className, 'fa-regular fa-star')
+    assert.equal(second.defaultIcon.className, 'fa-solid fa-star')
 })
 
 test('adding, removing, and applying presets updates empty state and counter', () => {

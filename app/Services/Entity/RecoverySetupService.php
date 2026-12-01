@@ -36,7 +36,7 @@ class RecoverySetupService
         $moduleIcons = [];
         foreach (EntityType::inCampaign($this->campaign)->get() as $entityType) {
             $moduleNames[$entityType->id] = $entityType->name();
-            $moduleIcons[$entityType->id] = $entityType->icon() ?: 'fa-regular fa-cube';
+            $moduleIcons[$entityType->id] = $entityType->icon() ?: 'fa-solid fa-cube';
         }
 
         $elements = DB::select(
@@ -94,8 +94,8 @@ class RecoverySetupService
                     ? __('entities.article')
                     : Arr::get($moduleNames, $typeId, $unknownUser),
                 'icon' => $isPost
-                    ? 'fa-duotone fa-pen'
-                    : Arr::get($moduleIcons, $typeId, 'fa-regular fa-cube'),
+                    ? 'fa-solid fa-pen'
+                    : Arr::get($moduleIcons, $typeId, 'fa-solid fa-cube'),
                 'parent_name' => $element->parent_name,
             ];
         }

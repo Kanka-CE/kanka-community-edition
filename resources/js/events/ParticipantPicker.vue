@@ -120,7 +120,7 @@ onBeforeUnmount(() => {
     <div ref="pickerRoot" class="rounded-lg border border-base-300 bg-base-100 p-3 shadow-xs flex flex-col gap-2.5">
         <div class="flex items-center gap-2">
             <div class="relative grow min-w-0">
-                <i class="fa-regular fa-magnifying-glass pointer-events-none absolute left-3 top-1/2 -translate-y-1/2 text-xs text-neutral-content" aria-hidden="true"></i>
+                <i class="fa-solid fa-magnifying-glass pointer-events-none absolute left-3 top-1/2 -translate-y-1/2 text-xs text-neutral-content" aria-hidden="true"></i>
                 <input
                     ref="searchInput"
                     v-model="query"
@@ -140,11 +140,11 @@ onBeforeUnmount(() => {
                     :aria-label="labels.cancel"
                     @click="clearQuery"
                 >
-                    <i class="fa-regular fa-xmark text-xs" aria-hidden="true"></i>
+                    <i class="fa-solid fa-xmark text-xs" aria-hidden="true"></i>
                 </button>
             </div>
             <button type="button" class="btn2 btn-ghost btn-sm shrink-0" :aria-label="labels.close" @click="$emit('close')">
-                <i class="fa-regular fa-xmark" aria-hidden="true"></i>
+                <i class="fa-solid fa-xmark" aria-hidden="true"></i>
             </button>
         </div>
 
@@ -167,13 +167,13 @@ onBeforeUnmount(() => {
                 <img v-if="entity.image" :src="entity.image" alt="" class="w-8 h-8 rounded-full object-cover shrink-0" />
                 <span v-else class="w-8 h-8 rounded-full bg-base-200 flex items-center justify-center shrink-0 text-neutral-content">
                     <i v-if="entity.icon" :class="entity.icon" class="text-xs" aria-hidden="true"></i>
-                    <i v-else class="fa-regular fa-circle-user text-xs" aria-hidden="true"></i>
+                    <i v-else class="fa-solid fa-circle-user text-xs" aria-hidden="true"></i>
                 </span>
                 <span class="min-w-0 grow flex items-center gap-2">
                     <span class="truncate font-medium">{{ entity.name }}</span>
                     <span v-if="entity.type" class="text-xs text-neutral-content bg-base-200/80 px-1.5 py-0.5 rounded shrink-0">{{ entity.type }}</span>
                 </span>
-                <i class="fa-regular fa-plus text-xs text-neutral-content shrink-0" aria-hidden="true"></i>
+                <i class="fa-solid fa-plus text-xs text-neutral-content shrink-0" aria-hidden="true"></i>
             </button>
         </div>
         <p v-else class="text-sm text-neutral-content px-1">{{ searched ? labels.no_results : labels.search_hint }}</p>

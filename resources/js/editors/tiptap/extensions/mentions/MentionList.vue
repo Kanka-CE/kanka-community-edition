@@ -40,10 +40,10 @@ watch(() => props.items, () => {
 })
 
 const sectionConfig: Record<SectionType, { label: string; icon: string }> = {
-    entities: { label: 'Entries', icon: 'fa-regular fa-bookmark' },
-    posts: { label: 'Articles', icon: 'fa-regular fa-newspaper' },
-    attributes: { label: 'Properties', icon: 'fa-regular fa-heart' },
-    new: { label: 'Create New', icon: 'fa-regular fa-plus' },
+    entities: { label: 'Entries', icon: 'fa-solid fa-book-bookmark' },
+    posts: { label: 'Articles', icon: 'fa-solid fa-newspaper' },
+    attributes: { label: 'Properties', icon: 'fa-solid fa-heart' },
+    new: { label: 'Create New', icon: 'fa-solid fa-plus' },
 }
 
 const sections = computed<Section[]>(() => {
@@ -148,7 +148,7 @@ defineExpose({
                 >
                     <div class="flex gap-2 items-center min-w-0">
                         <template v-if="section.key === 'new'">
-                            <i class="fa-regular fa-plus text-success shrink-0" aria-hidden="true"></i>
+                            <i class="fa-solid fa-plus text-success shrink-0" aria-hidden="true"></i>
                         </template>
                         <img
                             v-else-if="item.image"
@@ -160,7 +160,7 @@ defineExpose({
                         <span class="mention-name flex items-center gap-1 min-w-0">
                             <span v-html="item.name"></span>
                             <template v-if="item.alias_name">
-                                <i class="fa-regular fa-masks-theater shrink-0" aria-hidden="true"></i>
+                                <i class="fa-solid fa-masks-theater shrink-0" aria-hidden="true"></i>
                                 ({{ item.alias_name }})
                             </template>
                         </span>
@@ -175,7 +175,7 @@ defineExpose({
                 Type at least 3 characters
             </span>
             <span v-else-if="showLoading">
-                <i class="fa-solid fa-spinner fa-spin" aria-hidden="true"></i>
+                <i class="fa-solid fa-spinner fa-spinner" aria-hidden="true"></i>
                 Loading...
             </span>
             <span v-else-if="showNoResults">

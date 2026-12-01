@@ -16,8 +16,8 @@ if (auth()->check() && auth()->user()->can('update', $entity)) {
                     <button type="button" class="cursor-pointer user-select element-toggle group text-left grow flex items-center justify-between gap-2" data-animate="collapse" data-target="#sidebar-pinned-elements" aria-expanded="true" aria-controls="sidebar-pinned-elements">
                         <span class="text-xs font-semibold uppercase tracking-wider">{{ __('entities/pins.title') }}</span>
                         <span class="text-xs shrink-0">
-                            <x-icon class="fa-regular fa-chevron-up icon-show transition-transform duration-200 group-hover:-translate-y-0.5" />
-                            <x-icon class="fa-regular fa-chevron-down icon-hide transition-transform duration-200 group-hover:translate-y-0.5" />
+                            <x-icon class="fa-solid fa-chevron-up icon-show transition-transform duration-200 group-hover:-translate-y-0.5" />
+                            <x-icon class="fa-solid fa-chevron-down icon-hide transition-transform duration-200 group-hover:translate-y-0.5" />
                         </span>
                     </button>
                     <a href="https://docs.kanka.io/en/latest/features/profile-sidebar.html" data-toggle="tooltip" data-title="{{ __('general.documentation') }}" class="text-link shrink-0 text-xs absolute right-5 in-[.entity-details-sheet]:static">

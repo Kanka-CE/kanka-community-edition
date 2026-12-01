@@ -4,7 +4,7 @@
        class="relative aspect-square w-full overflow-hidden bg-base-200 flex items-center justify-center">
         <x-icon class="{{ $asset->icon() }} text-5xl md:text-6xl text-base-content/40 group-hover:text-primary transition-colors" />
         <span class="absolute bottom-2 right-2 text-xs text-base-content/40 group-hover:text-primary transition-colors">
-            <x-icon class="fa-regular fa-arrow-up-right-from-square" />
+            <x-icon class="fa-solid fa-arrow-up-right-from-square" />
         </span>
     </a>
 

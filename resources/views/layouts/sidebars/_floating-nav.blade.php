@@ -30,7 +30,7 @@
             @if (!empty($campaign) && $campaign->image)
                 <img src="{{ Img::for($campaign->image)->crop(64, 64)->url() }}" alt="{{ $campaign->name }}" class="size-7 rounded-full object-cover" />
             @else
-                <x-icon class="fa-regular fa-earth-americas text-sm" />
+                <x-icon class="fa-solid fa-earth-americas text-sm" />
             @endif
         </button>
     @endif
@@ -59,7 +59,7 @@
                     aria-label="{{ __('crud.create') }}"
                     class="size-8 rounded-full inline-flex items-center justify-center hover:bg-primary hover:text-primary-content transition-colors"
                 >
-                    <x-icon class="fa-regular fa-plus text-sm" />
+                    <x-icon class="fa-solid fa-plus text-sm" />
                 </a>
             @endif
         </div>
@@ -100,7 +100,7 @@
                             {{ auth()->user()->initials() }}
                         </div>
                     @elseif ($isDefaultAvatar)
-                        <x-icon class="fa-regular fa-circle-user text-lg text-base-content/80" />
+                        <x-icon class="fa-solid fa-circle-user text-lg text-base-content/80" />
                     @else
                         <div class="size-7 rounded-full cover-background" style="background-image: url('{{ $avatar }}')"></div>
                     @endif

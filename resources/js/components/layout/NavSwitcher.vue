@@ -6,7 +6,7 @@
         <button v-if="impersonation" type="button" class="flex min-h-9 max-w-52 items-center gap-2 rounded-lg bg-warning px-3 text-sm font-semibold text-warning-content hover:bg-warning/90" @click="openProfile()" :aria-label="impersonation.label" :aria-expanded="is_expanded">
             <span class="truncate max-md:hidden">{{ impersonation.label }}</span>
             <span class="truncate md:hidden">{{ impersonation.shortLabel }}</span>
-            <i class="fa-regular fa-angle-down shrink-0" aria-hidden="true"></i>
+            <i class="fa-solid fa-angle-down shrink-0" aria-hidden="true"></i>
         </button>
         <button v-else type="button" class="profile btn2 btn-ghost btn-square size-9.5! min-h-9.5! shrink-0 flex items-center justify-center text-center uppercase" v-on:click="openProfile()" aria-label="Profile settings" :aria-expanded="is_expanded && view_profile">
             <div class="indicator relative inline-flex w-max">
@@ -37,17 +37,17 @@
             >
                 <div v-if="impersonation" class="flex flex-col gap-4 overflow-y-auto p-5">
                     <button type="button" class="absolute right-3 top-3 flex size-9 items-center justify-center rounded-xl bg-base-100 hover:bg-base-200 transition-colors cursor-pointer" :aria-label="close_label" @click="closeDrawer()">
-                        <i class="fa-regular fa-times" aria-hidden="true"></i>
+                        <i class="fa-solid fa-times" aria-hidden="true"></i>
                     </button>
                     <div class="pr-11 font-semibold wrap-anywhere">{{ impersonation.label }}</div>
                     <a :href="impersonation.returnUrl" class="flex min-h-11 items-center gap-3 text-link">
-                        <i class="fa-regular fa-sign-out-alt" aria-hidden="true"></i>
+                        <i class="fa-solid fa-sign-out-alt" aria-hidden="true"></i>
                         {{ impersonation.returnLabel }}
                     </a>
                     <ImpersonationRoles :impersonation="impersonation" />
                 </div>
                 <div class="temporary p-10 text-center text-base-content/60" v-else-if="is_loading">
-                    <i class="fa-solid fa-spinner fa-spin text-lg" aria-hidden="true"></i>
+                    <i class="fa-solid fa-spinner fa-spinner text-lg" aria-hidden="true"></i>
                 </div>
                 <template v-else>
                     <div class="flex items-center gap-2 p-3 flex-none">
@@ -59,7 +59,7 @@
                                 @click="openCampaigns()"
                                 aria-label="Campaign list"
                             >
-                                <i class="fa-regular fa-earth-americas text-xs shrink-0" aria-hidden="true"></i>
+                                <i class="fa-solid fa-earth-americas text-xs shrink-0" aria-hidden="true"></i>
                                 <span class="truncate">{{ campaigns_label }}</span>
                             </button>
                             <button
@@ -69,7 +69,7 @@
                                 @click="openProfile()"
                                 aria-label="Profile pane"
                             >
-                                <i class="fa-regular fa-user text-xs shrink-0" aria-hidden="true"></i>
+                                <i class="fa-solid fa-user text-xs shrink-0" aria-hidden="true"></i>
                                 <span class="truncate">{{ profile.your_profile || profile.name }}</span>
                                 <span v-if="show_alerts" class="size-2 rounded-full bg-boosted shrink-0"></span>
                             </button>
@@ -80,7 +80,7 @@
                             :aria-label="close_label"
                             @click="closeDrawer()"
                         >
-                            <i class="fa-regular fa-times" aria-hidden="true"></i>
+                            <i class="fa-solid fa-times" aria-hidden="true"></i>
                         </button>
                     </div>
 
@@ -117,7 +117,7 @@
                                     </Notification>
                                 </div>
                                 <div class="flex items-center gap-2.5 p-3 rounded-xl bg-base-200/40 text-xs text-base-content/60" v-else>
-                                    <i class="fa-regular fa-circle-check text-sm text-base-content/45" aria-hidden="true"></i>
+                                    <i class="fa-solid fa-circle-check text-sm text-base-content/45" aria-hidden="true"></i>
                                     <span>{{ notifications.none }}</span>
                                 </div>
                             </div>
@@ -152,12 +152,12 @@
                                         </div>
                                         <div class="text-xs text-link flex items-center gap-1.5 mt-0.5" v-else>
                                             <span>{{ profile.subscription.call_to_action_2 }}</span>
-                                            <i class="fa-duotone fa-credit-card" aria-hidden="true" v-if="pro"></i>
-                                            <i class="fa-regular fa-credit-card" aria-hidden="true" v-else></i>
+                                            <i class="fa-solid fa-credit-card" aria-hidden="true" v-if="pro"></i>
+                                            <i class="fa-solid fa-credit-card" aria-hidden="true" v-else></i>
                                             <i class="fa-brands fa-paypal" aria-hidden="true"></i>
                                         </div>
                                     </div>
-                                    <i class="fa-regular fa-angle-right text-xs text-base-content/45 shrink-0" aria-hidden="true"></i>
+                                    <i class="fa-solid fa-angle-right text-xs text-base-content/45 shrink-0" aria-hidden="true"></i>
                                 </a>
                             </div>
                         </div>
@@ -182,7 +182,7 @@
                                             <span class="px-1.5 py-0.5 rounded-full bg-base-200 text-[11px] font-medium text-base-content/70 leading-none">{{ campaigns.member.length }}</span>
                                         </div>
                                         <a v-bind:href="campaigns.urls.reorder" class="text-link inline-flex items-center gap-1" v-if="campaigns.member.length > 0">
-                                            <i class="fa-regular fa-arrow-up-arrow-down" aria-hidden="true"></i>
+                                            <i class="fa-solid fa-arrow-up-arrow-down" aria-hidden="true"></i>
                                             {{ campaigns.texts.reorder }}
                                         </a>
                                     </div>
@@ -200,7 +200,7 @@
                                             class="flex items-center gap-3 p-2 rounded-xl border border-dashed border-base-content/20 hover:border-primary/50 hover:bg-base-200/60 text-sm text-base-content/75 hover:text-base-content transition-colors"
                                         >
                                             <div class="size-9 rounded-lg bg-base-200 flex items-center justify-center shrink-0">
-                                                <i class="fa-regular fa-plus text-xs" aria-hidden="true"></i>
+                                                <i class="fa-solid fa-plus text-xs" aria-hidden="true"></i>
                                             </div>
                                             <span class="truncate">{{ campaigns.texts.new }}</span>
                                         </a>
@@ -225,7 +225,7 @@
                                             class="flex items-center gap-3 p-2 rounded-xl border border-dashed border-base-content/20 hover:border-primary/50 hover:bg-base-200/60 text-sm text-base-content/75 hover:text-base-content transition-colors"
                                         >
                                             <div class="size-9 rounded-lg bg-base-200 flex items-center justify-center shrink-0">
-                                                <i class="fa-regular fa-compass text-xs" aria-hidden="true"></i>
+                                                <i class="fa-solid fa-compass text-xs" aria-hidden="true"></i>
                                             </div>
                                             <span class="truncate">{{ campaigns.texts.follow }}</span>
                                         </a>
@@ -238,33 +238,33 @@
                     <div class="flex-none p-3 border-t border-base-content/10" v-if="view_profile">
                         <div class="flex flex-col gap-0.5" v-if="!profile.is_impersonating">
                             <a v-bind:href="profile.urls.settings.url" class="px-3 py-2 rounded-xl hover:bg-base-200 text-sm text-base-content flex items-center gap-3 transition-colors">
-                                <i class="fa-regular fa-cog w-4 text-center text-base-content/60" aria-hidden="true"></i>
+                                <i class="fa-solid fa-cog w-4 text-center text-base-content/60" aria-hidden="true"></i>
                                 {{ profile.urls.settings.name }}
                             </a>
                             <a v-bind:href="profile.urls.profile.url" class="px-3 py-2 rounded-xl hover:bg-base-200 text-sm text-base-content flex items-center gap-3 transition-colors">
-                                <i class="fa-regular fa-user w-4 text-center text-base-content/60" aria-hidden="true"></i>
+                                <i class="fa-solid fa-user w-4 text-center text-base-content/60" aria-hidden="true"></i>
                                 {{ profile.urls.profile.name }}
                             </a>
                             <a href="https://plugins.kanka.io" class="px-3 py-2 rounded-xl hover:bg-base-200 text-sm text-base-content flex items-center gap-3 transition-colors">
-                                <i class="fa-regular fa-puzzle-piece w-4 text-center text-base-content/60" aria-hidden="true"></i>
+                                <i class="fa-solid fa-puzzle-piece w-4 text-center text-base-content/60" aria-hidden="true"></i>
                                 {{ marketplace.title }}
                             </a>
                             <a href="https://docs.kanka.io/en/latest/" class="px-3 py-2 rounded-xl hover:bg-base-200 text-sm text-base-content flex items-center gap-3 transition-colors" target="_blank">
-                                <i class="fa-regular fa-question-circle w-4 text-center text-base-content/60" aria-hidden="true"></i>
+                                <i class="fa-solid fa-question-circle w-4 text-center text-base-content/60" aria-hidden="true"></i>
                                 <span class="grow">{{ profile.urls.help.name }}</span>
-                                <i class="fa-regular fa-arrow-up-right-from-square text-xs text-base-content/45" aria-hidden="true"></i>
+                                <i class="fa-solid fa-arrow-up-right-from-square text-xs text-base-content/45" aria-hidden="true"></i>
                             </a>
 
                             <div class="border-t border-base-content/10 my-1"></div>
 
                             <button type="button" v-on:click="logout()" class="w-full px-3 py-2 rounded-xl hover:bg-base-200 text-sm text-base-content flex items-center gap-3 transition-colors cursor-pointer text-left">
-                                <i class="fa-regular fa-sign-out w-4 text-center text-base-content/60" aria-hidden="true"></i>
+                                <i class="fa-solid fa-sign-out w-4 text-center text-base-content/60" aria-hidden="true"></i>
                                 {{ profile.urls.logout.name }}
                             </button>
                         </div>
                         <div class="flex flex-col" v-else>
                             <a v-bind:href="profile.return.url" class="px-3 py-2 rounded-xl hover:bg-base-200 text-sm text-link flex items-center gap-3 transition-colors">
-                                <i class="fa-regular fa-sign-out-alt w-4 text-center" aria-hidden="true"></i>
+                                <i class="fa-solid fa-sign-out-alt w-4 text-center" aria-hidden="true"></i>
                                 {{ profile.return.name }}
                             </a>
                         </div>

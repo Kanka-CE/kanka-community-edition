@@ -27,8 +27,8 @@
             :disabled="is_loading"
             @click="dismiss(notification)"
         >
-            <i v-if="is_loading" class="fa-solid fa-spinner fa-spin text-xs" aria-hidden="true"></i>
-            <i v-else class="fa-regular fa-times text-xs" aria-hidden="true"></i>
+            <i v-if="is_loading" class="fa-solid fa-spinner fa-spinner text-xs" aria-hidden="true"></i>
+            <i v-else class="fa-solid fa-times text-xs" aria-hidden="true"></i>
         </button>
     </div>
 </template>
@@ -55,7 +55,7 @@ const is_dismissed = ref(false);
 const is_loading = ref(false);
 
 const iconClass = (notification) => {
-    let icon = 'fa-regular fa-' + notification.icon;
+    let icon = 'fa-solid fa-' + notification.icon;
     if (notification.colour === 'red') {
         icon += ' text-red';
     }

@@ -12,7 +12,7 @@
                 <a href="{{ route('entities.entry.edit', [$campaign, $entity]) }}"
                    class="group flex items-start gap-3 p-4 rounded-lg bg-base-200/60 hover:bg-base-200 transition-colors text-left">
                     <span class="shrink-0 mt-0.5 text-primary">
-                        <x-icon class="fa-regular fa-feather fa-lg" />
+                        <x-icon class="fa-solid fa-feather fa-lg" />
                     </span>
                     <div>
                         <div class="font-medium text-base-content group-hover:text-primary transition-colors">
@@ -30,7 +30,7 @@
                    data-entity-type="post"
                    class="group flex items-start gap-3 p-4 rounded-lg bg-base-200/60 hover:bg-base-200 transition-colors text-left">
                     <span class="shrink-0 mt-0.5 text-primary">
-                        <x-icon class="fa-regular fa-pen-to-square fa-lg" />
+                        <x-icon class="fa-solid fa-pen-to-square fa-lg" />
                     </span>
                     <div>
                         <div class="font-medium text-base-content group-hover:text-primary transition-colors">

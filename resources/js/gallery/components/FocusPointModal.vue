@@ -6,11 +6,11 @@
     >
         <header class="flex items-center justify-between p-4 md:p-5">
             <div class="flex items-center gap-2">
-                <i class="fa-regular fa-bullseye text-primary" aria-hidden="true"></i>
+                <i class="fa-solid fa-bullseye text-primary" aria-hidden="true"></i>
                 <h4 class="text-lg font-medium">{{ trans('focus_point') }}</h4>
             </div>
             <button type="button" class="text-base-content cursor-pointer" @click="close" :aria-label="trans('cancel')">
-                <i class="fa-regular fa-circle-xmark text-lg" aria-hidden="true"></i>
+                <i class="fa-solid fa-circle-xmark text-lg" aria-hidden="true"></i>
             </button>
         </header>
 
@@ -49,7 +49,7 @@
                                 :style="{ left: pointPercent.x + '%', top: pointPercent.y + '%' }"
                                 aria-hidden="true"
                             >
-                                <i class="fa-duotone fa-arrow-up-left-from-circle"></i>
+                                <i class="fa-solid fa-arrow-up-left-from-circle"></i>
                             </span>
                         </div>
                     </div>
@@ -96,7 +96,7 @@
             <div class="flex items-center gap-2">
                 <button type="button" class="btn2 btn-default btn-sm" @click="close">{{ trans('cancel') }}</button>
                 <button type="button" class="btn2 btn-primary btn-sm" :disabled="saving" @click="save">
-                    <i v-if="saving" class="fa-solid fa-spinner fa-spin" aria-hidden="true"></i>
+                    <i v-if="saving" class="fa-solid fa-spinner fa-spinner" aria-hidden="true"></i>
                     <span>{{ trans('save') }}</span>
                 </button>
             </div>

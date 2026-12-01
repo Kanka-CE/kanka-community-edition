@@ -3,19 +3,19 @@
         <nav class="mobile-navigation fixed inset-x-0 bottom-0 z-830 flex items-center justify-evenly gap-1 border-t border-base-300 bg-base-100 px-3 pt-2 md:hidden" :aria-label="navigationLabel" @wheel.prevent>
             <button ref="exploreButton" type="button" class="sidebar-toggle flex min-h-12 min-w-0 flex-1 flex-col items-center justify-center gap-1 rounded-xl text-neutral-content hover:bg-base-200" :aria-expanded="sidebarOpen" @click="toggleSidebar">
                 <span class="flex size-6 shrink-0 items-center justify-center" aria-hidden="true">
-                    <i class="fa-regular fa-bars text-xl leading-none"></i>
+                    <i class="fa-solid fa-bars text-xl leading-none"></i>
                 </span>
                 <span class="whitespace-nowrap text-xs font-medium tracking-normal">{{ exploreLabel }}</span>
             </button>
             <button type="button" data-tour="search" class="flex min-h-12 min-w-0 flex-1 flex-col items-center justify-center gap-1 rounded-xl text-neutral-content hover:bg-base-200" @click="search">
                 <span class="flex size-6 shrink-0 items-center justify-center" aria-hidden="true">
-                    <i class="fa-regular fa-magnifying-glass text-xl leading-none"></i>
+                    <i class="fa-solid fa-magnifying-glass text-xl leading-none"></i>
                 </span>
                 <span class="whitespace-nowrap text-xs font-medium tracking-normal">{{ searchLabel }}</span>
             </button>
             <button v-if="quickCreateUrl" type="button" data-tour="create" class="flex min-h-12 min-w-0 flex-1 flex-col items-center justify-center gap-1 rounded-xl text-neutral-content hover:bg-base-200" @click="quickCreate">
                 <span class="flex size-6 shrink-0 items-center justify-center" aria-hidden="true">
-                    <i class="fa-regular fa-bolt text-xl leading-none"></i>
+                    <i class="fa-solid fa-bolt text-xl leading-none"></i>
                 </span>
                 <span class="whitespace-nowrap text-xs font-medium tracking-normal">{{ createLabel }}</span>
             </button>
@@ -26,7 +26,7 @@
                         <span v-else class="flex size-5 items-center justify-center rounded-full bg-base-200 text-xs font-semibold uppercase">{{ initials }}</span>
                         <span v-if="!impersonation && hasUnread" class="absolute -right-0.5 -top-0.5 size-2 rounded-full bg-boost"></span>
                     </template>
-                    <i v-else class="fa-regular fa-user text-xl leading-none"></i>
+                    <i v-else class="fa-solid fa-user text-xl leading-none"></i>
                 </span>
                 <span v-if="impersonation" class="max-w-full truncate rounded bg-warning px-1 text-xs font-semibold text-warning-content">{{ impersonation.shortLabel }}</span>
                 <span v-else class="whitespace-nowrap text-xs font-medium tracking-normal">{{ authenticated ? accountTexts.title : loginLabel }}</span>

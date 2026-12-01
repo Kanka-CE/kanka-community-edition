@@ -57,7 +57,7 @@ it('returns deleted entities and posts with deleter, type, icon, parent, and exp
         ->and($postElement['deleted_name'])->toBe($user->name)
         ->and($postElement['type_id'])->toBe(0)
         ->and($postElement['type_name'])->toBe(__('entities.article'))
-        ->and($postElement['icon'])->toBe('fa-duotone fa-pen')
+        ->and($postElement['icon'])->toBe('fa-solid fa-pen')
         ->and($postElement['deleted_at_formatted'])->toBe($postDeletedAt->toDateTimeString())
         ->and($postElement['deleted_at_timestamp'])->toBe($postDeletedAt->timestamp)
         ->and($postElement['days_left'])->toBeInt()

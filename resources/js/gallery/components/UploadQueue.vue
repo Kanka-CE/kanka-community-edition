@@ -5,8 +5,8 @@
     >
         <div class="flex items-center justify-between px-4 py-2.5 bg-base-200/70 text-sm font-medium">
             <div class="flex items-center gap-2">
-                <i v-if="hasActive" class="fa-solid fa-spinner fa-spin text-primary" aria-hidden="true"></i>
-                <i v-else class="fa-regular fa-circle-check text-success" aria-hidden="true"></i>
+                <i v-if="hasActive" class="fa-solid fa-spinner fa-spinner text-primary" aria-hidden="true"></i>
+                <i v-else class="fa-solid fa-circle-check text-success" aria-hidden="true"></i>
                 <span>{{ uploadSummary }}</span>
             </div>
             <button type="button" class="text-neutral-content hover:text-base-content cursor-pointer" @click="$emit('clear-finished')" aria-label="Close">

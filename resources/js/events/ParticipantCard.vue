@@ -46,7 +46,7 @@ function cancelRole() {
             class="participant-drag-handle touch-none cursor-grab active:cursor-grabbing text-neutral-content hover:text-base-content pt-2.5 shrink-0"
             :title="labels.drag_to_reorder"
         >
-            <i class="fa-regular fa-grip-dots-vertical" aria-hidden="true"></i>
+            <i class="fa-solid fa-grip-dots-vertical" aria-hidden="true"></i>
         </span>
 
         <a
@@ -58,7 +58,7 @@ function cancelRole() {
             <img v-if="participant.image" :src="participant.image" alt="" class="rounded-full w-10 h-10 object-cover" />
             <span v-else class="w-10 h-10 rounded-full bg-base-200 flex items-center justify-center text-neutral-content">
                 <i v-if="participant.icon" :class="participant.icon" aria-hidden="true"></i>
-                <i v-else class="fa-regular fa-circle-user" aria-hidden="true"></i>
+                <i v-else class="fa-solid fa-circle-user" aria-hidden="true"></i>
             </span>
         </a>
 
@@ -106,7 +106,7 @@ function cancelRole() {
                     class="self-start text-xs text-neutral-content hover:text-base-content opacity-100 md:opacity-0 md:group-hover/card:opacity-100 md:focus-visible:opacity-100 transition cursor-pointer"
                     @click="startEditRole"
                 >
-                    <i class="fa-regular fa-plus text-[10px]" aria-hidden="true"></i>
+                    <i class="fa-solid fa-plus text-[10px]" aria-hidden="true"></i>
                     {{ labels.add_role }}
                 </button>
             </template>
@@ -124,7 +124,7 @@ function cancelRole() {
                     :aria-expanded="menuOpen"
                     @click.stop="emit('toggle-menu', participant.entity_id)"
                 >
-                    <i class="fa-regular fa-ellipsis-vertical" aria-hidden="true"></i>
+                    <i class="fa-solid fa-ellipsis-vertical" aria-hidden="true"></i>
                 </button>
                 <div
                     v-if="menuOpen"
@@ -132,11 +132,11 @@ function cancelRole() {
                     role="menu"
                 >
                     <button v-if="index > 0" type="button" class="flex items-center gap-2 rounded px-2.5 py-1.5 text-left hover:bg-base-200" role="menuitem" @click="emit('reorder', participant, -1)">
-                        <i class="fa-regular fa-arrow-up w-4 text-center text-neutral-content" aria-hidden="true"></i>
+                        <i class="fa-solid fa-arrow-up w-4 text-center text-neutral-content" aria-hidden="true"></i>
                         {{ labels.move_up }}
                     </button>
                     <button v-if="index < totalInGroup - 1" type="button" class="flex items-center gap-2 rounded px-2.5 py-1.5 text-left hover:bg-base-200" role="menuitem" @click="emit('reorder', participant, 1)">
-                        <i class="fa-regular fa-arrow-down w-4 text-center text-neutral-content" aria-hidden="true"></i>
+                        <i class="fa-solid fa-arrow-down w-4 text-center text-neutral-content" aria-hidden="true"></i>
                         {{ labels.move_down }}
                     </button>
                     <template v-if="groups.length">
@@ -161,12 +161,12 @@ function cancelRole() {
                             role="menuitem"
                             @click="emit('move', participant, null)"
                         >
-                            <i class="fa-regular fa-folder-minus w-4 text-center text-neutral-content" aria-hidden="true"></i>
+                            <i class="fa-solid fa-folder-minus w-4 text-center text-neutral-content" aria-hidden="true"></i>
                             {{ labels.ungrouped }}
                         </button>
                     </template>
                     <button type="button" class="flex items-center gap-2 rounded px-2.5 py-1.5 text-left text-error-content hover:bg-base-200 mt-1 border-t border-base-200 pt-2" role="menuitem" @click="emit('remove', participant)">
-                        <i class="fa-regular fa-xmark w-4 text-center" aria-hidden="true"></i>
+                        <i class="fa-solid fa-xmark w-4 text-center" aria-hidden="true"></i>
                         {{ labels.remove }}
                     </button>
                 </div>
@@ -177,7 +177,7 @@ function cancelRole() {
                 :aria-label="`${labels.remove}: ${participant.name}`"
                 @click="emit('remove', participant)"
             >
-                <i class="fa-regular fa-xmark" aria-hidden="true"></i>
+                <i class="fa-solid fa-xmark" aria-hidden="true"></i>
             </button>
         </div>
     </div>

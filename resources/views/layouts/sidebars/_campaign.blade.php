@@ -34,7 +34,7 @@
                         <span class="campaign-name truncate text-xl">
                             {!! $campaign->name !!}
                         </span>
-                        <x-icon class="fa-regular fa-angle-down text-xs text-white/75 group-hover:text-white hidden md:inline-block shrink-0" />
+                        <x-icon class="fa-solid fa-angle-down text-xs text-white/75 group-hover:text-white hidden md:inline-block shrink-0" />
                     </button>
                 @else
                     <div class="campaign-name grow truncate text-xl">
@@ -44,7 +44,7 @@
                 @if (!$campaign->image && auth()->check() && auth()->user()->can('update', $campaign))
                     <a href="#" class="text-white/80 hover:text-white shrink-0" data-toggle="dialog"
                        data-url="{{ route('campaign.sidebar.image', [$campaign]) }}" data-tooltip data-title="{{ __('campaigns/sidebar.tooltips.image') }}">
-                        <x-icon class="fa-regular fa-image" />
+                        <x-icon class="fa-solid fa-image" />
                     </a>
                 @endif
             </div>

@@ -36,7 +36,7 @@
             <div class="rounded-2xl bg-box p-4 shadow-xs flex flex-col sm:flex-row sm:items-center sm:justify-between gap-3 border border-primary/40">
                 <div class="flex items-start gap-3">
                     <div class="w-10 h-10 rounded-xl bg-base-200 flex items-center justify-center shrink-0 text-primary">
-                        <x-icon class="fa-regular fa-pause-circle text-lg" />
+                        <x-icon class="fa-solid fa-pause-circle text-lg" />
                     </div>
                     <div class="flex flex-col gap-0.5">
                         <div class="font-semibold">{{ __('subscriptions/pause.banner.title') }}</div>
@@ -56,7 +56,7 @@
             <div class="rounded-2xl bg-box p-4 shadow-xs flex flex-col sm:flex-row sm:items-center sm:justify-between gap-3 border border-primary/40">
                 <div class="flex items-start gap-3">
                     <div class="w-10 h-10 rounded-xl bg-base-200 flex items-center justify-center shrink-0 text-primary">
-                        <x-icon class="fa-regular fa-calendar-check text-lg" />
+                        <x-icon class="fa-solid fa-calendar-check text-lg" />
                     </div>
                     <div class="flex flex-col gap-0.5">
                         <div class="font-semibold">
@@ -228,19 +228,19 @@
 
         <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3 text-sm text-neutral-content">
             <div class="flex items-center gap-2 rounded-xl bg-box px-3 py-2.5 shadow-xs">
-                <x-icon class="fa-regular fa-handshake text-primary shrink-0" />
+                <x-icon class="fa-solid fa-handshake text-primary shrink-0" />
                 <span>{{ __('tiers.reassurance.refund') }}</span>
             </div>
             <div class="flex items-center gap-2 rounded-xl bg-box px-3 py-2.5 shadow-xs">
-                <x-icon class="fa-regular fa-arrows-rotate text-primary shrink-0" />
+                <x-icon class="fa-solid fa-arrows-rotate text-primary shrink-0" />
                 <span>{{ __('tiers.reassurance.cancel') }}</span>
             </div>
             <div class="flex items-center gap-2 rounded-xl bg-box px-3 py-2.5 shadow-xs">
-                <x-icon class="fa-regular fa-shield text-primary shrink-0" />
+                <x-icon class="fa-solid fa-shield text-primary shrink-0" />
                 <span>{{ __('tiers.reassurance.data') }}</span>
             </div>
             <div class="flex items-center gap-2 rounded-xl bg-box px-3 py-2.5 shadow-xs">
-                <x-icon class="fa-regular fa-users text-primary shrink-0" />
+                <x-icon class="fa-solid fa-users text-primary shrink-0" />
                 <span>{{ __('tiers.reassurance.shared') }}</span>
             </div>
         </div>
@@ -249,7 +249,7 @@
             <div class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-3">
                 <div class="flex items-center gap-3">
                     <div class="w-10 h-10 rounded-xl bg-base-200 flex items-center justify-center shrink-0">
-                        <x-icon class="fa-regular fa-gem text-boost text-lg" />
+                        <x-icon class="fa-solid fa-gem text-boost text-lg" />
                     </div>
                     <div>
                         <h3 class="text-lg font-semibold m-0">{{ __('tiers.premium_summary.title') }}</h3>
@@ -266,13 +266,13 @@
                 </div>
                 <a href="https://kanka.io/premium" class="btn2 btn-sm shrink-0 self-start sm:self-center inline-flex items-center gap-1.5" target="_blank" rel="noopener noreferrer">
                     {{ __('tiers.premium_summary.more') }}
-                    <x-icon class="fa-regular fa-external-link text-xs" />
+                    <x-icon class="fa-solid fa-external-link text-xs" />
                 </a>
             </div>
             <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3">
                 <div class="rounded-xl bg-base-200/60 p-3.5 flex items-start gap-3">
                     <div class="w-8 h-8 rounded-lg bg-base-100 flex items-center justify-center shrink-0 text-boost">
-                        <x-icon class="fa-regular fa-palette" />
+                        <x-icon class="fa-solid fa-palette" />
                     </div>
                     <div class="flex flex-col gap-0.5">
                         <div class="text-sm font-semibold">{{ __('tiers.premium_summary.plugins_title') }}</div>
@@ -281,7 +281,7 @@
                 </div>
                 <div class="rounded-xl bg-base-200/60 p-3.5 flex items-start gap-3">
                     <div class="w-8 h-8 rounded-lg bg-base-100 flex items-center justify-center shrink-0 text-boost">
-                        <x-icon class="fa-regular fa-map" />
+                        <x-icon class="fa-solid fa-map" />
                     </div>
                     <div class="flex flex-col gap-0.5">
                         <div class="text-sm font-semibold">{{ __('tiers.premium_summary.maps_title') }}</div>
@@ -290,7 +290,7 @@
                 </div>
                 <div class="rounded-xl bg-base-200/60 p-3.5 flex items-start gap-3">
                     <div class="w-8 h-8 rounded-lg bg-base-100 flex items-center justify-center shrink-0 text-boost">
-                        <x-icon class="fa-regular fa-layer-group" />
+                        <x-icon class="fa-solid fa-layer-group" />
                     </div>
                     <div class="flex flex-col gap-0.5">
                         <div class="text-sm font-semibold">{{ __('tiers.premium_summary.structure_title') }}</div>
@@ -299,7 +299,7 @@
                 </div>
                 <div class="rounded-xl bg-base-200/60 p-3.5 flex items-start gap-3">
                     <div class="w-8 h-8 rounded-lg bg-base-100 flex items-center justify-center shrink-0 text-boost">
-                        <x-icon class="fa-regular fa-users" />
+                        <x-icon class="fa-solid fa-users" />
                     </div>
                     <div class="flex flex-col gap-0.5">
                         <div class="text-sm font-semibold">{{ __('tiers.premium_summary.sharing_title') }}</div>

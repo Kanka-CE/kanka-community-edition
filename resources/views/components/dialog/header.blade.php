@@ -6,7 +6,7 @@
             @else
                 data-dialog-back
             @endif>
-            <x-icon class="fa-regular fa-angle-left" />
+            <x-icon class="fa-solid fa-angle-left" />
             {{ __('crud.actions.back') }}
         </button>
     @endif

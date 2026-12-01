@@ -3,7 +3,7 @@
         <header class="flex gap-6 items-center p-4 md:p-6 justify-between">
             <h4 class="text-lg font-normal">{{ trans.browse.title }}</h4>
             <button type="button" class="text-base-content cursor-pointer" @click="closeBrowser()" title="Close">
-                <i class="fa-regular fa-circle-xmark" aria-hidden="true"></i>
+                <i class="fa-solid fa-circle-xmark" aria-hidden="true"></i>
                 <span class="sr-only">Close</span>
             </button>
         </header>
@@ -37,7 +37,7 @@
                         :class="mode === 'large' ? 'bg-base-100' : 'bg-transparent text-neutral-content'"
                         @click="toggle('large')"
                     >
-                        <i class="fa-regular fa-grid-2" aria-hidden="true"></i>
+                        <i class="fa-solid fa-grid-2" aria-hidden="true"></i>
                         {{ trans.browse.layouts.large }}
                     </button>
                     <button
@@ -46,7 +46,7 @@
                         :class="mode === 'small' ? 'bg-base-100' : 'bg-transparent text-neutral-content'"
                         @click="toggle('small')"
                     >
-                        <i class="fa-regular fa-grid-4" aria-hidden="true"></i>
+                        <i class="fa-solid fa-grid-4" aria-hidden="true"></i>
                         {{ trans.browse.layouts.small }}
                     </button>
                 </div>
@@ -55,7 +55,7 @@
             <!-- Breadcrumbs -->
             <div v-if="!error && breadcrumbs.length > 0" class="flex items-center gap-1.5 flex-wrap text-xs">
                 <button type="button" class="hover:underline cursor-pointer text-neutral-content" @click="loadUrl(props.api)">
-                    <i class="fa-regular fa-house" aria-hidden="true"></i>
+                    <i class="fa-solid fa-house" aria-hidden="true"></i>
                 </button>
                 <template v-for="(crumb, idx) in breadcrumbs" :key="crumb.id">
                     <span class="text-neutral-content">/</span>
@@ -71,7 +71,7 @@
             </div>
 
             <div class="md:h-36 text-center flex items-center justify-center w-full" v-if="loading || searching">
-                <i class="fa-solid fa-spinner fa-spin" aria-label="Loading"></i>
+                <i class="fa-solid fa-spinner fa-spinner" aria-label="Loading"></i>
             </div>
 
             <template v-else>
@@ -82,7 +82,7 @@
                 </p>
 
                 <div class="text-center py-4" v-if="!error && term && !images.length">
-                    <i class="fa-regular fa-search text-neutral-content text-2xl mb-4" aria-hidden="true"></i>
+                    <i class="fa-solid fa-search text-neutral-content text-2xl mb-4" aria-hidden="true"></i>
                     <p>{{ trans.browse.search.no_results?.replace(':term', term) }}</p>
                     <p class="text-base-content/60 text-sm mt-1">{{ trans.browse.search.try_again }}</p>
                 </div>
@@ -104,7 +104,7 @@
                                 {{ Number(folder.image_count) === 1 ? trans.browse.folder_count_one : trans.browse.folder_count?.replace(':count', String(folder.image_count)) }}
                             </div>
                         </div>
-                        <i class="fa-regular fa-chevron-right text-neutral-content" aria-label="Open folder" v-if="folder.image_count !== undefined && folder.image_count !== null" />
+                        <i class="fa-solid fa-chevron-right text-neutral-content" aria-label="Open folder" v-if="folder.image_count !== undefined && folder.image_count !== null" />
                     </div>
                 </div>
 
@@ -131,7 +131,7 @@
                         :disabled="!pagination.prev"
                         @click="loadUrl(pagination.prev)"
                     >
-                        <i class="fa-regular fa-chevron-left" aria-hidden="true"></i>
+                        <i class="fa-solid fa-chevron-left" aria-hidden="true"></i>
                         Previous
                     </button>
                     <span class="text-neutral-content tabular-nums">
@@ -144,7 +144,7 @@
                         @click="loadUrl(pagination.next)"
                     >
                         Next
-                        <i class="fa-regular fa-chevron-right" aria-hidden="true"></i>
+                        <i class="fa-solid fa-chevron-right" aria-hidden="true"></i>
                     </button>
                 </div>
             </template>

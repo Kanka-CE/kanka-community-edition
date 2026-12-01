@@ -8,7 +8,7 @@
         </div>
         <div v-else-if="impersonation" class="flex flex-col gap-4">
             <a :href="impersonation.returnUrl" class="flex min-h-12 items-center gap-3 rounded-xl px-3 text-link hover:bg-base-200">
-                <i class="fa-regular fa-sign-out-alt" aria-hidden="true"></i>
+                <i class="fa-solid fa-sign-out-alt" aria-hidden="true"></i>
                 {{ impersonation.returnLabel }}
             </a>
             <ImpersonationRoles :impersonation="impersonation" />
@@ -16,12 +16,12 @@
                 <div class="px-4 pt-3 text-xs text-neutral-content">{{ texts.current_world }}</div>
                 <a :href="worldUrl" class="flex min-h-12 items-center justify-between gap-3 px-4 pb-2 text-link">
                     <span class="min-w-0 truncate">{{ worldName }}</span>
-                    <span class="flex shrink-0 items-center gap-2 text-xs">{{ texts.home }}<i class="fa-regular fa-angle-right" aria-hidden="true"></i></span>
+                    <span class="flex shrink-0 items-center gap-2 text-xs">{{ texts.home }}<i class="fa-solid fa-angle-right" aria-hidden="true"></i></span>
                 </a>
             </section>
         </div>
         <div v-else-if="loading" class="flex min-h-32 items-center justify-center" role="status" :aria-label="texts.loading">
-            <i class="fa-solid fa-spinner fa-spin" aria-hidden="true"></i>
+            <i class="fa-solid fa-spinner fa-spinner" aria-hidden="true"></i>
         </div>
         <div v-else-if="error" class="flex flex-col gap-4">
             <p class="text-sm text-neutral-content">{{ texts.error }}</p>
@@ -43,30 +43,30 @@
                     <div class="px-4 pt-3 text-xs text-neutral-content">{{ texts.current_world }}</div>
                     <a :href="worldUrl" class="flex min-h-12 items-center justify-between gap-3 px-4 pb-2 text-link">
                         <span class="min-w-0 truncate">{{ worldName }}</span>
-                        <span class="flex shrink-0 items-center gap-2 text-xs">{{ texts.home }}<i class="fa-regular fa-angle-right" aria-hidden="true"></i></span>
+                        <span class="flex shrink-0 items-center gap-2 text-xs">{{ texts.home }}<i class="fa-solid fa-angle-right" aria-hidden="true"></i></span>
                     </a>
                     <button v-if="!data.profile.is_impersonating" type="button" class="flex min-h-12 w-full items-center gap-3 border-t border-base-300 px-4 text-left hover:bg-base-200" @click="panel = 'worlds'">
-                        <i class="fa-regular fa-grid-2 text-neutral-content" aria-hidden="true"></i>
+                        <i class="fa-solid fa-grid-2 text-neutral-content" aria-hidden="true"></i>
                         <span class="grow">{{ texts.switch_world }}</span>
-                        <i class="fa-regular fa-angle-right text-neutral-content" aria-hidden="true"></i>
+                        <i class="fa-solid fa-angle-right text-neutral-content" aria-hidden="true"></i>
                     </button>
                 </section>
                 <div class="flex flex-col gap-1">
                     <button v-if="data.notifications.title" type="button" class="flex min-h-12 items-center gap-3 rounded-xl px-3 text-left hover:bg-base-200" @click="panel = 'notifications'">
-                        <i class="fa-regular fa-bell w-5 text-neutral-content" aria-hidden="true"></i>
+                        <i class="fa-solid fa-bell w-5 text-neutral-content" aria-hidden="true"></i>
                         <span class="grow">{{ data.notifications.title }}</span>
                         <span v-if="data.notifications.messages?.length" class="rounded-full bg-base-200 px-2 text-xs">{{ data.notifications.messages.length }}</span>
-                        <i class="fa-regular fa-angle-right text-neutral-content" aria-hidden="true"></i>
+                        <i class="fa-solid fa-angle-right text-neutral-content" aria-hidden="true"></i>
                     </button>
                     <template v-if="!data.profile.is_impersonating">
                         <a :href="data.profile.urls.settings.url" class="flex min-h-12 items-center gap-3 rounded-xl px-3 hover:bg-base-200">
-                            <i class="fa-regular fa-gear w-5 text-neutral-content" aria-hidden="true"></i><span>{{ texts.preferences }}</span>
+                            <i class="fa-solid fa-gear w-5 text-neutral-content" aria-hidden="true"></i><span>{{ texts.preferences }}</span>
                         </a>
                         <button type="button" class="flex min-h-12 items-center gap-3 rounded-xl px-3 text-left hover:bg-base-200" @click="panel = 'more'">
-                            <i class="fa-regular fa-ellipsis w-5 text-neutral-content" aria-hidden="true"></i><span class="grow">{{ texts.more }}</span><i class="fa-regular fa-angle-right text-neutral-content" aria-hidden="true"></i>
+                            <i class="fa-solid fa-ellipsis w-5 text-neutral-content" aria-hidden="true"></i><span class="grow">{{ texts.more }}</span><i class="fa-solid fa-angle-right text-neutral-content" aria-hidden="true"></i>
                         </button>
                         <button type="button" class="flex min-h-12 items-center gap-3 rounded-xl px-3 text-left text-neutral-content hover:bg-base-200" @click="logout">
-                            <i class="fa-regular fa-sign-out w-5" aria-hidden="true"></i><span>{{ data.profile.urls.logout.name }}</span>
+                            <i class="fa-solid fa-sign-out w-5" aria-hidden="true"></i><span>{{ data.profile.urls.logout.name }}</span>
                         </button>
                     </template>
                     <a v-else :href="data.profile.return.url" class="flex min-h-12 items-center gap-3 rounded-xl px-3 text-link">{{ data.profile.return.name }}</a>
@@ -79,14 +79,14 @@
                         <a v-for="world in group.worlds" :key="world.url" :href="world.url" class="flex min-h-14 items-center gap-3 rounded-xl px-2 hover:bg-base-200">
                             <img :src="world.image || worldPlaceholder" alt="" class="size-10 shrink-0 rounded-lg object-cover" />
                             <span class="min-w-0 grow break-words">{{ world.name }}</span>
-                            <i class="fa-regular fa-angle-right shrink-0 text-neutral-content" aria-hidden="true"></i>
+                            <i class="fa-solid fa-angle-right shrink-0 text-neutral-content" aria-hidden="true"></i>
                         </a>
                     </div>
                 </section>
                 <div class="flex flex-col gap-1 border-t border-base-300 pt-3">
-                    <a :href="data.campaigns.urls.new" class="flex min-h-11 items-center gap-3 px-2 text-link"><i class="fa-regular fa-plus" aria-hidden="true"></i>{{ texts.new_world }}</a>
-                    <a :href="data.campaigns.urls.follow" class="flex min-h-11 items-center gap-3 px-2 text-link"><i class="fa-regular fa-compass" aria-hidden="true"></i>{{ texts.discover }}</a>
-                    <a :href="data.campaigns.urls.reorder" class="flex min-h-11 items-center gap-3 px-2 text-link"><i class="fa-regular fa-arrow-up-arrow-down" aria-hidden="true"></i>{{ data.campaigns.texts.reorder }}</a>
+                    <a :href="data.campaigns.urls.new" class="flex min-h-11 items-center gap-3 px-2 text-link"><i class="fa-solid fa-plus" aria-hidden="true"></i>{{ texts.new_world }}</a>
+                    <a :href="data.campaigns.urls.follow" class="flex min-h-11 items-center gap-3 px-2 text-link"><i class="fa-solid fa-compass" aria-hidden="true"></i>{{ texts.discover }}</a>
+                    <a :href="data.campaigns.urls.reorder" class="flex min-h-11 items-center gap-3 px-2 text-link"><i class="fa-solid fa-arrow-up-arrow-down" aria-hidden="true"></i>{{ data.campaigns.texts.reorder }}</a>
                 </div>
             </div>
             <div v-else-if="panel === 'notifications'" class="flex flex-col gap-3">

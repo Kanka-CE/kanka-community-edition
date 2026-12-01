@@ -14,7 +14,7 @@
             @if ($campaign->boosted())
                 <x-slot name="actions">
                     <a href="{{ route('campaign_roles.index', $campaign) }}" class="btn2 btn-sm btn-ghost">
-                        <x-icon class="fa-regular fa-users-gear" />
+                        <x-icon class="fa-solid fa-users-gear" />
                         {{ __('campaigns/sidebar-v2.manage_roles') }}
                     </a>
                     @if (app()->isLocal())
@@ -43,7 +43,7 @@
                         data-sidebar-role-tab="default"
                         class="inline-flex items-center gap-2 px-3 py-2 rounded-lg text-sm font-medium transition-colors {{ $defaultActive ? 'bg-primary text-primary-content shadow-xs' : 'bg-base-100 hover:bg-base-200 text-base-content' }}"
                     >
-                        <i class="fa-duotone fa-sliders" aria-hidden="true"></i>
+                        <i class="fa-solid fa-sliders" aria-hidden="true"></i>
                         <span>{{ __('campaigns/sidebar-v2.default') }}</span>
                         <span
                             data-custom-badge
@@ -57,8 +57,8 @@
                             $isActive = $target === $roleKey;
                             $isCustom = in_array($roleKey, $customTargets, true);
                             $roleIcon = $role->isPublic()
-                                ? 'fa-duotone fa-globe'
-                                : ($role->isAdmin() ? 'fa-duotone fa-shield-halved' : 'fa-duotone fa-users');
+                                ? 'fa-solid fa-globe'
+                                : ($role->isAdmin() ? 'fa-solid fa-shield-halved' : 'fa-solid fa-users');
                         @endphp
                         <a
                             href="{{ route('campaign-sidebar', [$campaign, 'role' => $role->id]) }}"
@@ -80,7 +80,7 @@
 
                 @if ($selectedRole && !$hasCustomLayout)
                     <div data-inheriting-banner class="bg-base-100 rounded-lg px-4 py-3 text-sm flex items-center gap-3">
-                        <i class="fa-regular fa-circle-info text-info shrink-0" aria-hidden="true"></i>
+                        <i class="fa-solid fa-circle-info text-info shrink-0" aria-hidden="true"></i>
                         <span>{{ __('campaigns/sidebar-v2.inheriting_banner', ['role' => $selectedRole->name]) }}</span>
                     </div>
                 @endif
@@ -88,11 +88,11 @@
                 @if (collect($catalog)->contains(fn ($entry) => ! empty($entry['duplicates_category'])))
                     <div data-duplicate-bookmarks-banner class="bg-base-100 rounded-lg px-4 py-3 text-sm flex flex-wrap items-center justify-between gap-3">
                         <div class="flex items-center gap-3 min-w-0">
-                            <i class="fa-regular fa-circle-info text-warning shrink-0" aria-hidden="true"></i>
+                            <i class="fa-solid fa-circle-info text-warning shrink-0" aria-hidden="true"></i>
                             <span>{{ __('campaigns/sidebar-v2.duplicate_bookmarks_banner') }}</span>
                         </div>
                         <a href="{{ route('bookmarks.index', $campaign) }}" class="btn2 btn-xs btn-ghost shrink-0">
-                            <i class="fa-regular fa-bookmark" aria-hidden="true"></i>
+                            <i class="fa-solid fa-book-bookmark" aria-hidden="true"></i>
                             {{ __('campaigns/sidebar-v2.manage_bookmarks') }}
                         </a>
                     </div>

@@ -23,7 +23,7 @@
         <div class="absolute top-2 left-2 z-10 flex items-center gap-1">
             @if ($asset->isPinned())
                 <div class="rounded-full bg-base-100/90 text-base-content w-7 h-7 flex items-center justify-center text-xs shadow-xs">
-                    <x-icon class="fa-regular fa-thumbtack" :title="__('crud.fields.is_star')" tooltip />
+                    <x-icon class="fa-solid fa-thumbtack" :title="__('crud.fields.is_star')" tooltip />
                 </div>
             @endif
             @if (! $asset->isVisibleAll())

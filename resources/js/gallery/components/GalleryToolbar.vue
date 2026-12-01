@@ -9,13 +9,13 @@
                 @click="$emit('toggle-sidebar')"
                 :title="trans('folders_title')"
             >
-                <i class="fa-regular fa-sidebar" aria-hidden="true"></i>
+                <i class="fa-solid fa-sidebar" aria-hidden="true"></i>
             </button>
 
             <!-- Search + Scope -->
             <div class="flex items-center gap-1 grow min-w-[200px]">
                 <div class="relative flex items-center grow">
-                    <i class="fa-regular fa-magnifying-glass absolute left-3 text-neutral-content text-xs pointer-events-none" aria-hidden="true"></i>
+                    <i class="fa-solid fa-magnifying-glass absolute left-3 text-neutral-content text-xs pointer-events-none" aria-hidden="true"></i>
                     <input
                         ref="searchInputRef"
                         type="text"
@@ -54,7 +54,7 @@
                     :class="activeFilterCount > 0 ? 'ring-1 ring-primary text-primary' : ''"
                     @click="showFilters = !showFilters; showSort = false; showUploadMenu = false"
                 >
-                    <i class="fa-regular fa-filter" aria-hidden="true"></i>
+                    <i class="fa-solid fa-filter" aria-hidden="true"></i>
                     <span class="hidden md:inline">{{ trans('filters') }}</span>
                     <span v-if="activeFilterCount > 0" class="badge badge-xs badge-primary">{{ activeFilterCount }}</span>
                 </button>
@@ -123,7 +123,7 @@
                     class="btn2 btn-default btn-sm whitespace-nowrap"
                     @click="showSort = !showSort; showFilters = false; showUploadMenu = false"
                 >
-                    <i class="fa-regular fa-arrow-up-arrow-down" aria-hidden="true"></i>
+                    <i class="fa-solid fa-arrow-up-arrow-down" aria-hidden="true"></i>
                     <span class="hidden md:inline">{{ currentSortLabel }}</span>
                 </button>
 
@@ -139,7 +139,7 @@
                         :class="sort === opt.value ? 'bg-base-200 font-medium' : ''"
                         @click="$emit('update:sort', opt.value); showSort = false"
                     >
-                        <i class="fa-regular fa-check w-4 text-xs" :class="sort === opt.value ? 'opacity-100 text-primary' : 'opacity-0'" aria-hidden="true"></i>
+                        <i class="fa-solid fa-check w-4 text-xs" :class="sort === opt.value ? 'opacity-100 text-primary' : 'opacity-0'" aria-hidden="true"></i>
                         <span>{{ opt.label }}</span>
                     </button>
                 </div>
@@ -154,7 +154,7 @@
                     @click="$emit('update:view', 'grid-md')"
                     :title="trans('views_grid')"
                 >
-                    <i class="fa-regular fa-grid-2" aria-hidden="true"></i>
+                    <i class="fa-solid fa-grid-2" aria-hidden="true"></i>
                     <span class="hidden xl:inline">{{ trans('views_grid') }}</span>
                 </button>
                 <button
@@ -164,7 +164,7 @@
                     @click="$emit('update:view', 'grid-sm')"
                     :title="trans('views_compact')"
                 >
-                    <i class="fa-regular fa-grid-4" aria-hidden="true"></i>
+                    <i class="fa-solid fa-grid-4" aria-hidden="true"></i>
                     <span class="hidden xl:inline">{{ trans('views_compact') }}</span>
                 </button>
                 <button
@@ -174,7 +174,7 @@
                     @click="$emit('update:view', 'table')"
                     :title="trans('views_table')"
                 >
-                    <i class="fa-regular fa-table-list" aria-hidden="true"></i>
+                    <i class="fa-solid fa-table-list" aria-hidden="true"></i>
                     <span class="hidden xl:inline">{{ trans('views_table') }}</span>
                 </button>
             </div>
@@ -188,7 +188,7 @@
                     @click="$emit('open-folder-details')"
                     :title="trans('details')"
                 >
-                    <i class="fa-regular fa-clipboard" aria-hidden="true"></i>
+                    <i class="fa-solid fa-clipboard" aria-hidden="true"></i>
                     <span class="hidden sm:inline">{{ trans('details') }}</span>
                 </button>
 
@@ -199,7 +199,7 @@
                     @click="$emit('new-folder')"
                     :title="trans('new_folder')"
                 >
-                    <i class="fa-regular fa-folder-plus" aria-hidden="true"></i>
+                    <i class="fa-solid fa-folder-plus" aria-hidden="true"></i>
                     <span class="hidden sm:inline">{{ trans('new_folder') }}</span>
                 </button>
 
@@ -210,7 +210,7 @@
                     :class="mobileSelectMode ? 'btn-primary' : 'btn-default'"
                     @click="$emit('toggle-mobile-select')"
                 >
-                    <i class="fa-regular fa-list-check" aria-hidden="true"></i>
+                    <i class="fa-solid fa-list-check" aria-hidden="true"></i>
                 </button>
 
                 <div v-if="canUpload" class="relative" ref="uploadWrapRef">
@@ -220,7 +220,7 @@
                             class="btn2 btn-primary btn-sm whitespace-nowrap rounded-r-none!"
                             @click="$emit('trigger-upload')"
                         >
-                            <i class="fa-regular fa-upload" aria-hidden="true"></i>
+                            <i class="fa-solid fa-upload" aria-hidden="true"></i>
                             <span class="hidden sm:inline">{{ trans('upload_files') }}</span>
                         </button>
                         <button
@@ -241,7 +241,7 @@
                             class="flex items-center gap-2 px-2.5 py-2 rounded-lg text-left hover:bg-base-200 cursor-pointer"
                             @click="showUploadMenu = false; $emit('trigger-upload')"
                         >
-                            <i class="fa-regular fa-upload w-4 text-center" aria-hidden="true"></i>
+                            <i class="fa-solid fa-upload w-4 text-center" aria-hidden="true"></i>
                             <span>{{ trans('upload_files') }}</span>
                         </button>
                         <button
@@ -249,7 +249,7 @@
                             class="flex items-center gap-2 px-2.5 py-2 rounded-lg text-left hover:bg-base-200 cursor-pointer"
                             @click="showUploadMenu = false; $emit('open-url-upload')"
                         >
-                            <i class="fa-regular fa-link w-4 text-center" aria-hidden="true"></i>
+                            <i class="fa-solid fa-link w-4 text-center" aria-hidden="true"></i>
                             <span>{{ trans('upload_url') }}</span>
                         </button>
                     </div>

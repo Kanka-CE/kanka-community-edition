@@ -5,7 +5,7 @@
             <header v-else class="flex items-center justify-between gap-3 px-5 py-3">
                 <h2 class="m-0 text-lg font-semibold">{{ title }}</h2>
                 <button type="button" class="flex size-11 shrink-0 items-center justify-center rounded-xl hover:bg-base-200" :aria-label="closeLabel" @click="dialog?.close()">
-                    <i class="fa-regular fa-times" aria-hidden="true"></i>
+                    <i class="fa-solid fa-times" aria-hidden="true"></i>
                 </button>
             </header>
             <article class="px-5 pb-6"><slot /></article>

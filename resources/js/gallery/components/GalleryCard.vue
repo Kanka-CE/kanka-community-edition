@@ -26,7 +26,7 @@
             @click.stop="$emit('toggle-select', file, $event)"
             :aria-label="file.is_selected ? 'Deselect' : 'Select'"
         >
-            <i :class="file.is_selected ? 'fa-solid fa-check text-xs' : 'fa-regular fa-square text-xs'" aria-hidden="true"></i>
+            <i :class="file.is_selected ? 'fa-solid fa-check text-xs' : 'fa-solid fa-square text-xs'" aria-hidden="true"></i>
         </button>
 
         <!-- Quick Menu button -->
@@ -41,7 +41,7 @@
                 @click.stop="$emit('lightbox', file)"
                 title="Preview"
             >
-                <i class="fa-regular fa-magnifying-glass-plus text-xs" aria-hidden="true"></i>
+                <i class="fa-solid fa-magnifying-glass-plus text-xs" aria-hidden="true"></i>
             </button>
             <button
                 type="button"
@@ -60,23 +60,23 @@
             @click.stop
         >
             <button type="button" class="flex items-center gap-2 px-2.5 py-1.5 rounded-lg hover:bg-base-200 text-left cursor-pointer" @click="menuOpen = false; $emit('open', file)">
-                <i class="fa-regular fa-circle-info w-3.5 text-center" aria-hidden="true"></i>
+                <i class="fa-solid fa-circle-info w-3.5 text-center" aria-hidden="true"></i>
                 <span>{{ trans('details') }}</span>
             </button>
             <button type="button" class="flex items-center gap-2 px-2.5 py-1.5 rounded-lg hover:bg-base-200 text-left cursor-pointer" @click="menuOpen = false; $emit('copy-url', file)">
-                <i class="fa-regular fa-link w-3.5 text-center" aria-hidden="true"></i>
+                <i class="fa-solid fa-link w-3.5 text-center" aria-hidden="true"></i>
                 <span>{{ trans('copy_url') }}</span>
             </button>
             <button type="button" class="flex items-center gap-2 px-2.5 py-1.5 rounded-lg hover:bg-base-200 text-left cursor-pointer" @click="menuOpen = false; $emit('copy-admin-link', file)">
-                <i class="fa-regular fa-share-nodes w-3.5 text-center" aria-hidden="true"></i>
+                <i class="fa-solid fa-share-nodes w-3.5 text-center" aria-hidden="true"></i>
                 <span>{{ trans('copy_admin_link') }}</span>
             </button>
             <a :href="file.link" :download="file.name" class="flex items-center gap-2 px-2.5 py-1.5 rounded-lg hover:bg-base-200 text-left">
-                <i class="fa-regular fa-download w-3.5 text-center" aria-hidden="true"></i>
+                <i class="fa-solid fa-download w-3.5 text-center" aria-hidden="true"></i>
                 <span>{{ trans('download') }}</span>
             </a>
             <button v-if="file.can_edit" type="button" class="flex items-center gap-2 px-2.5 py-1.5 rounded-lg hover:bg-base-200 text-error-content text-left cursor-pointer" @click="menuOpen = false; $emit('delete', file)">
-                <i class="fa-regular fa-trash-can w-3.5 text-center" aria-hidden="true"></i>
+                <i class="fa-solid fa-trash-can w-3.5 text-center" aria-hidden="true"></i>
                 <span>{{ trans('delete') }}</span>
             </button>
         </div>
@@ -98,7 +98,7 @@
                     </div>
                 </div>
                 <div v-else class="w-full h-full flex items-center justify-center text-neutral-content">
-                    <i class="fa-regular fa-folder" :class="compact ? 'text-3xl' : 'text-5xl'" aria-hidden="true"></i>
+                    <i class="fa-solid fa-folder" :class="compact ? 'text-3xl' : 'text-5xl'" aria-hidden="true"></i>
                 </div>
                 <span v-if="file.items_count !== null" class="absolute bottom-1.5 right-1.5 px-1.5 py-0.5 rounded bg-black/60 text-white text-[10px] tabular-nums">
                     {{ file.items_count }}
@@ -129,7 +129,7 @@
             <!-- Fallback -->
             <template v-else>
                 <div class="w-full h-full flex items-center justify-center text-neutral-content">
-                    <i class="fa-regular fa-file-image text-3xl" aria-hidden="true"></i>
+                    <i class="fa-solid fa-file-image text-3xl" aria-hidden="true"></i>
                 </div>
             </template>
         </div>
@@ -137,7 +137,7 @@
         <!-- Card Footer -->
         <div :class="compact ? 'p-2' : 'p-2.5 md:p-3'" class="flex flex-col gap-1 min-w-0">
             <div class="flex items-center gap-1.5 min-w-0">
-                <i v-if="file.is_folder" class="fa-regular fa-folder text-xs text-neutral-content shrink-0" aria-hidden="true"></i>
+                <i v-if="file.is_folder" class="fa-solid fa-folder text-xs text-neutral-content shrink-0" aria-hidden="true"></i>
                 <span class="text-sm font-medium truncate grow" :title="file.name">{{ file.name }}</span>
                 <i v-if="Number(file.visibility_id) > 1" :class="visibilityIcon" class="text-xs text-neutral-content shrink-0" :title="visibilityTitle" aria-hidden="true"></i>
             </div>
@@ -145,7 +145,7 @@
             <div v-if="!compact && !file.is_folder" class="flex items-center justify-between gap-2 text-[11px] text-neutral-content tabular-nums">
                 <span>{{ file.size }}<template v-if="file.ext"> · {{ file.ext.toUpperCase() }}</template></span>
                 <span v-if="file.usage_count !== null && file.usage_count > 0" class="inline-flex items-center gap-1 text-primary font-medium">
-                    <i class="fa-regular fa-cubes text-[10px]" aria-hidden="true"></i>
+                    <i class="fa-solid fa-cubes text-[10px]" aria-hidden="true"></i>
                     {{ file.usage_count }}
                 </span>
             </div>
@@ -184,11 +184,11 @@ const canDrag = computed(() => props.canManage || props.file.can_edit)
 
 const visibilityIcon = computed(() => {
     switch (Number(props.file.visibility_id)) {
-        case 2: return 'fa-regular fa-lock'
-        case 3: return 'fa-regular fa-user-lock'
-        case 4: return 'fa-regular fa-user-secret'
-        case 5: return 'fa-regular fa-users'
-        default: return 'fa-regular fa-eye'
+        case 2: return 'fa-solid fa-lock'
+        case 3: return 'fa-solid fa-user-lock'
+        case 4: return 'fa-solid fa-user-secret'
+        case 5: return 'fa-solid fa-users'
+        default: return 'fa-solid fa-eye'
     }
 })
 

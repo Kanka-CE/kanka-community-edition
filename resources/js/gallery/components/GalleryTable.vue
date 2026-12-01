@@ -1,6 +1,6 @@
 <template>
     <div v-if="files.length === 0" class="bg-base-100 rounded-xl p-10 text-center flex flex-col items-center gap-2 text-neutral-content shadow-sm">
-        <i class="fa-regular fa-images text-4xl opacity-60" aria-hidden="true"></i>
+        <i class="fa-solid fa-images text-4xl opacity-60" aria-hidden="true"></i>
         <p class="text-base font-medium text-base-content">
             {{ hasFilters ? trans('empty_filtered') : trans('empty_title') }}
         </p>
@@ -80,16 +80,16 @@
                     </td>
                     <td class="p-2">
                         <div class="w-10 h-10 rounded-lg bg-base-200 overflow-hidden flex items-center justify-center shrink-0">
-                            <i v-if="file.is_folder" class="fa-regular fa-folder text-lg text-neutral-content" aria-hidden="true"></i>
+                            <i v-if="file.is_folder" class="fa-solid fa-folder text-lg text-neutral-content" aria-hidden="true"></i>
                             <span v-else-if="file.is_font" class="text-sm font-serif">Aa</span>
                             <img v-else-if="file.thumbnail" :src="file.thumbnail" :alt="file.name" class="w-full h-full object-cover" loading="lazy" />
-                            <i v-else class="fa-regular fa-file-image text-neutral-content" aria-hidden="true"></i>
+                            <i v-else class="fa-solid fa-file-image text-neutral-content" aria-hidden="true"></i>
                         </div>
                     </td>
                     <td class="p-3 max-w-xs">
                         <div class="flex items-center gap-2 min-w-0">
                             <span class="font-medium truncate">{{ file.name }}</span>
-                            <i v-if="Number(file.visibility_id) > 1" class="fa-regular fa-lock text-xs text-neutral-content shrink-0" :title="trans(`visibility.${file.visibility_id}`)"></i>
+                            <i v-if="Number(file.visibility_id) > 1" class="fa-solid fa-lock text-xs text-neutral-content shrink-0" :title="trans(`visibility.${file.visibility_id}`)"></i>
                         </div>
                     </td>
                     <td class="p-3 hidden sm:table-cell uppercase text-xs text-neutral-content">
@@ -123,7 +123,7 @@
                                 @click="$emit('copy-url', file)"
                                 :title="trans('copy_url')"
                             >
-                                <i class="fa-regular fa-link" aria-hidden="true"></i>
+                                <i class="fa-solid fa-link" aria-hidden="true"></i>
                             </button>
                             <button
                                 v-if="!file.is_folder"
@@ -132,7 +132,7 @@
                                 @click="$emit('copy-admin-link', file)"
                                 :title="trans('copy_admin_link')"
                             >
-                                <i class="fa-regular fa-share-nodes" aria-hidden="true"></i>
+                                <i class="fa-solid fa-share-nodes" aria-hidden="true"></i>
                             </button>
                             <button
                                 v-if="file.can_edit"
@@ -141,7 +141,7 @@
                                 @click="$emit('delete', file)"
                                 :title="trans('delete')"
                             >
-                                <i class="fa-regular fa-trash-can" aria-hidden="true"></i>
+                                <i class="fa-solid fa-trash-can" aria-hidden="true"></i>
                             </button>
                         </div>
                     </td>

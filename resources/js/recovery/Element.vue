@@ -6,7 +6,7 @@
     >
         <div class="flex items-start gap-3 min-w-0">
             <div class="w-9 h-9 rounded-lg bg-base-200 flex items-center justify-center shrink-0 text-neutral-content">
-                <i :class="model.icon || 'fa-regular fa-cube'" aria-hidden="true" />
+                <i :class="model.icon || 'fa-solid fa-cube'" aria-hidden="true" />
             </div>
             <div class="min-w-0 grow flex flex-col gap-0.5">
                 <div class="font-semibold text-base-content truncate" :title="model.name">
@@ -47,8 +47,8 @@
                 :disabled="disabled || model.is_recovering"
                 @click.stop="restoreElement"
             >
-                <i v-if="model.is_recovering" class="fa-solid fa-spinner fa-spin" aria-hidden="true" />
-                <i v-else class="fa-regular fa-rotate-left" aria-hidden="true" />
+                <i v-if="model.is_recovering" class="fa-solid fa-spinner fa-spinner" aria-hidden="true" />
+                <i v-else class="fa-solid fa-rotate-left" aria-hidden="true" />
                 <span>{{ trans('recover') }}</span>
             </button>
         </div>
@@ -85,7 +85,7 @@
         <div class="flex justify-end">
             <a :href="model.url" class="btn2 btn-ghost btn-xs">
                 <span>{{ trans('view_recovered') }}</span>
-                <i class="fa-regular fa-arrow-right" aria-hidden="true" />
+                <i class="fa-solid fa-arrow-right" aria-hidden="true" />
             </a>
         </div>
     </div>

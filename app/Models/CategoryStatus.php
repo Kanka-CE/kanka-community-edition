@@ -84,7 +84,7 @@ class CategoryStatus extends Model
             return '';
         }
 
-        return str_contains($this->icon, ' ') ? $this->icon : 'fa-regular ' . $this->icon;
+        return str_contains($this->icon, ' ') ? $this->icon : 'fa-solid ' . $this->icon;
     }
 
     public function isCustom(): bool

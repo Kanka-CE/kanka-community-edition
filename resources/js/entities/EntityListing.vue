@@ -8,7 +8,7 @@
             <div class="flex gap-2 items-center">
                 <button class="btn2 btn-disabled" disabled="disabled">
                     <i
-                        class="fa-solid fa-spinner fa-spin"
+                        class="fa-solid fa-spinner fa-spinner"
                         aria-label="Loading"
                     ></i>
                 </button>
@@ -18,7 +18,7 @@
             <div
                 class="rounded shadow-xs w-[47%] xs:w-[25%] sm:w-48 aspect-square flex items-center justify-center text-xl text-neutral-content"
             >
-                <i class="fa-solid fa-spinner fa-spin" aria-label="Loading"></i>
+                <i class="fa-solid fa-spinner fa-spinner" aria-label="Loading"></i>
             </div>
         </div>
     </div>
@@ -31,31 +31,31 @@
                 </div>
                 <div v-if="!bulkActions.selecting.value" class="flex shrink-0 items-center gap-1">
                     <a v-if="hasPermissions() && permissions.create" :href="urls.create" class="btn2 btn-primary btn-sm gap-2 px-3">
-                        <i class="fa-regular fa-plus" aria-hidden="true"></i>
+                        <i class="fa-solid fa-plus" aria-hidden="true"></i>
                         <span>{{ i18n.add }}</span>
                     </a>
                     <button type="button" class="flex size-11 items-center justify-center rounded-xl text-neutral-content hover:bg-base-200" :aria-label="i18n.actions" @click="mobilePanel = 'options'">
-                        <i class="fa-regular fa-ellipsis-v" aria-hidden="true"></i>
+                        <i class="fa-solid fa-ellipsis-v" aria-hidden="true"></i>
                     </button>
                 </div>
             </div>
             <div v-if="!bulkActions.selecting.value" class="flex items-center gap-2">
                 <form class="entity-list-search flex min-w-0 flex-1 items-center gap-2 rounded-xl border border-base-300 bg-base-100 px-3 focus-within:outline-2 focus-within:outline-primary/30" role="search" @submit.prevent="applyNameFilter">
-                    <i class="fa-regular fa-magnifying-glass pointer-events-none shrink-0 text-sm text-neutral-content" aria-hidden="true"></i>
+                    <i class="fa-solid fa-magnifying-glass pointer-events-none shrink-0 text-sm text-neutral-content" aria-hidden="true"></i>
                     <input v-model="nameFilter" type="search" class="min-h-11 min-w-0 w-full flex-1 appearance-none border-0! bg-transparent! p-0! outline-none!" :placeholder="i18n.findInList" :aria-label="i18n.findInList" @search="applyNameFilter" />
                 </form>
                 <button v-if="filtersEnabled" type="button" class="flex min-h-11 shrink-0 items-center gap-2 rounded-xl border border-base-300 bg-base-100 px-3 text-xs font-medium" :class="filters > 0 ? 'text-primary' : ''" @click="openFilters">
-                    <i class="fa-regular fa-sliders" aria-hidden="true"></i>
+                    <i class="fa-solid fa-sliders" aria-hidden="true"></i>
                     <span>{{ i18n.filterSort }}</span>
                     <span v-if="filters > 0" class="rounded-full bg-primary px-1.5 text-primary-content">{{ filters }}</span>
                 </button>
             </div>
             <div v-if="filters > 0 && !bulkActions.selecting.value" class="flex flex-wrap items-center gap-2">
                 <button type="button" class="flex min-h-11 items-center gap-2 rounded-xl bg-base-200 px-3 text-xs text-neutral-content" @click="clearFilters">
-                    <span>{{ i18n.clearFilters }}</span><i class="fa-regular fa-times" aria-hidden="true"></i>
+                    <span>{{ i18n.clearFilters }}</span><i class="fa-solid fa-times" aria-hidden="true"></i>
                 </button>
                 <button v-if="bookmarkable" type="button" class="flex min-h-11 items-center gap-2 px-3 text-xs text-link" @click="bookmark">
-                    <i class="fa-regular fa-bookmark" aria-hidden="true"></i><span>{{ i18n.bookmark }}</span>
+                    <i class="fa-solid fa-book-bookmark" aria-hidden="true"></i><span>{{ i18n.bookmark }}</span>
                 </button>
             </div>
         </div>
@@ -79,7 +79,7 @@
                     :title="i18n.filters"
                     @click="openFilters"
                 >
-                    <i class="fa-regular fa-filter" aria-hidden="true"></i>
+                    <i class="fa-solid fa-filter" aria-hidden="true"></i>
                     <span class="hidden lg:inline" v-html="i18n.filters"></span>
                 </button>
 
@@ -89,7 +89,7 @@
                     class="join"
                 >
                     <button class="btn2 btn-sm join-item" @click="openFilters">
-                        <i class="fa-regular fa-filter" aria-hidden="true"></i>
+                        <i class="fa-solid fa-filter" aria-hidden="true"></i>
                         <span
                             class="hidden lg:inline"
                             v-html="i18n.filters"
@@ -106,7 +106,7 @@
                         @click="bookmark"
                     >
                         <i
-                            class="fa-regular fa-bookmark"
+                            class="fa-solid fa-book-bookmark"
                             aria-hidden="true"
                         ></i>
                     </button>
@@ -115,7 +115,7 @@
                         :title="i18n.clearFilters"
                         @click="clearFilters"
                     >
-                        <i class="fa-regular fa-times" aria-hidden="true"></i>
+                        <i class="fa-solid fa-times" aria-hidden="true"></i>
                     </button>
                 </div>
             </div>
@@ -135,7 +135,7 @@
                     "
                 >
                     <i
-                        class="fa-solid fa-spinner fa-spin"
+                        class="fa-solid fa-spinner fa-spinner"
                         aria-label="Loading"
                     ></i>
                 </button>
@@ -160,7 +160,7 @@
                         v-tippy="i18n.nest"
                     >
                         <i
-                            class="fa-regular fa-layer-group"
+                            class="fa-solid fa-layer-group"
                             aria-hidden="true"
                         ></i>
                     </button>
@@ -175,7 +175,7 @@
                         v-tippy="i18n.flatten"
                     >
                         <i
-                            class="fa-regular fa-boxes-stacked"
+                            class="fa-solid fa-boxes-stacked"
                             aria-hidden="true"
                         ></i>
                     </button>
@@ -199,7 +199,7 @@
                         "
                         v-tippy="i18n.layout_grid"
                     >
-                        <i class="fa-regular fa-grid-2" aria-hidden="true"></i>
+                        <i class="fa-solid fa-grid-2" aria-hidden="true"></i>
                     </button>
                     <button
                         @click="layoutComposable.selectLayout(false)"
@@ -211,7 +211,7 @@
                         "
                         v-tippy="i18n.layout_table"
                     >
-                        <i class="fa-regular fa-list-ul" aria-hidden="true"></i>
+                        <i class="fa-solid fa-list-ul" aria-hidden="true"></i>
                     </button>
                 </div>
 
@@ -222,7 +222,7 @@
                         class="btn2 btn-sm"
                         :title="i18n.display"
                     >
-                        <i class="fa-regular fa-gear" aria-hidden="true"></i>
+                        <i class="fa-solid fa-gear" aria-hidden="true"></i>
                         <span
                             class="hidden lg:inline"
                             v-html="i18n.display"
@@ -238,7 +238,7 @@
                     :aria-label="i18n.select"
                 >
                     <i
-                        class="fa-regular fa-check-square"
+                        class="fa-solid fa-check-square"
                         aria-hidden="true"
                     ></i>
                     <span class="hidden lg:inline" v-html="i18n.select"></span>
@@ -250,7 +250,7 @@
                         :href="urls.create"
                         class="btn2 btn-primary btn-sm join-item btn-new-entity"
                     >
-                        <i class="fa-regular fa-plus" aria-hidden="true"></i>
+                        <i class="fa-solid fa-plus" aria-hidden="true"></i>
                         <span
                             class="hidden lg:inline"
                             v-html="entityType.singular"
@@ -266,7 +266,7 @@
                             aria-haspopup="menu"
                         >
                             <i
-                                class="fa-regular fa-caret-down"
+                                class="fa-solid fa-caret-down"
                                 aria-hidden="true"
                             ></i>
                         </button>
@@ -295,7 +295,7 @@
                         class="btn2 btn-primary btn-sm join-item"
                         @click="bulkActions.bulkDialog(urls.batch, actionsBtn)"
                     >
-                        <i class="fa-regular fa-pencil" aria-hidden="true"></i>
+                        <i class="fa-solid fa-pencil" aria-hidden="true"></i>
                         <span class="md:hidden" v-html="i18n.edit"></span>
                         <span
                             class="hidden lg:inline"
@@ -312,7 +312,7 @@
                             aria-haspopup="menu"
                         >
                             <i
-                                class="fa-regular fa-caret-down"
+                                class="fa-solid fa-caret-down"
                                 aria-hidden="true"
                             ></i>
                         </button>
@@ -324,7 +324,7 @@
                         class="btn2 btn-primary join-item"
                         @click="bulkActions.bulkPrint(printForm, actionsBtn)"
                     >
-                        <i class="fa-regular fa-print" aria-hidden="true"></i>
+                        <i class="fa-solid fa-print" aria-hidden="true"></i>
                         <span
                             class="hidden lg:inline"
                             v-html="i18n.bulkPrint"
@@ -340,7 +340,7 @@
                             aria-haspopup="menu"
                         >
                             <i
-                                class="fa-regular fa-caret-down"
+                                class="fa-solid fa-caret-down"
                                 aria-hidden="true"
                             ></i>
                         </button>
@@ -351,7 +351,7 @@
                     class="btn2 btn-outline btn-sm max-md:size-11! max-md:p-0!"
                     :aria-label="i18n.done"
                 >
-                    <i class="fa-regular fa-times" aria-hidden="true"></i>
+                    <i class="fa-solid fa-times" aria-hidden="true"></i>
                     <span class="hidden md:inline" v-html="i18n.done"></span>
                 </button>
             </div>
@@ -360,22 +360,22 @@
         <MobileSheet :model-value="mobilePanel !== null" :title="mobilePanelTitle" :close-label="i18n.close" @update:model-value="value => { if (!value) mobilePanel = null }">
             <div v-if="mobilePanel === 'options'" class="flex flex-col gap-1">
                 <button v-if="hasPermissions()" type="button" class="flex min-h-12 items-center gap-3 rounded-xl px-3 text-left hover:bg-base-200" @click="startMobileSelecting">
-                    <i class="fa-regular fa-check-square text-neutral-content" aria-hidden="true"></i><span>{{ i18n.select }}</span>
+                    <i class="fa-solid fa-check-square text-neutral-content" aria-hidden="true"></i><span>{{ i18n.select }}</span>
                 </button>
                 <button type="button" class="flex min-h-12 items-center gap-3 rounded-xl px-3 text-left hover:bg-base-200" @click="mobilePanel = 'display'">
-                    <i class="fa-regular fa-gear text-neutral-content" aria-hidden="true"></i><span>{{ i18n.listSettings }}</span>
+                    <i class="fa-solid fa-gear text-neutral-content" aria-hidden="true"></i><span>{{ i18n.listSettings }}</span>
                 </button>
                 <button v-if="permissions?.create && permissions?.template" type="button" class="flex min-h-12 items-center gap-3 rounded-xl px-3 text-left hover:bg-base-200" @click="mobilePanel = 'templates'">
-                    <i class="fa-regular fa-star text-neutral-content" aria-hidden="true"></i><span>{{ i18n.fromTemplate }}</span>
+                    <i class="fa-solid fa-star text-neutral-content" aria-hidden="true"></i><span>{{ i18n.fromTemplate }}</span>
                 </button>
             </div>
             <MobileListSettings v-else-if="mobilePanel === 'display'" :entity-type="entityType" :criteria-active="criteriaActive" :i18n="i18n" :ordering="orderingComposable" :nesting="nestingComposable" :layout="layoutComposable" :columns="columnsComposable" :per-page="perPageComposable" :toggleable-columns="toggleableColumns" @nest="nestingComposable.selectMode" @layout="layoutComposable.selectLayout" @per-page="handleSelectPerPage" />
             <div v-else-if="mobilePanel === 'templates'" class="flex flex-col gap-1">
                 <a v-for="template in templates" :key="template.id" :href="template.url" class="flex min-h-12 items-center gap-3 rounded-xl px-3 hover:bg-base-200">
-                    <i class="fa-regular fa-star text-neutral-content" aria-hidden="true"></i><span v-html="template.name"></span>
+                    <i class="fa-solid fa-star text-neutral-content" aria-hidden="true"></i><span v-html="template.name"></span>
                 </a>
                 <a href="https://docs.kanka.io/en/latest/guides/archetypes.html" class="flex min-h-12 items-center gap-3 rounded-xl px-3 text-sm text-link">
-                    <i class="fa-regular fa-external-link" aria-hidden="true"></i><span>{{ i18n.templates }}</span>
+                    <i class="fa-solid fa-external-link" aria-hidden="true"></i><span>{{ i18n.templates }}</span>
                 </a>
             </div>
         </MobileSheet>
@@ -386,7 +386,7 @@
                 v-if="entityApi.apiError.value"
                 class="flex flex-col gap-2 items-center justify-center w-full py-12 text-center text-neutral-content"
             >
-                <i class="fa-regular fa-triangle-exclamation text-2xl" aria-hidden="true"></i>
+                <i class="fa-solid fa-triangle-exclamation text-2xl" aria-hidden="true"></i>
                 <p v-html="i18n.loadError || 'Something went wrong loading this list. Please try refreshing the page.'"></p>
             </div>
             <EntityGrid
@@ -445,7 +445,7 @@
                 @pagination-change-page="getEntities"
             />
             <div v-else class="flex items-center">
-                <i class="fa-solid fa-spinner fa-spin" aria-label="Loading"></i>
+                <i class="fa-solid fa-spinner fa-spinner" aria-label="Loading"></i>
             </div>
         </div>
         <!-- Empty state -->
@@ -461,7 +461,7 @@
                 :href="urls.create"
                 class="btn2 btn-primary mb-2"
             >
-                <i class="fa-regular fa-plus" aria-hidden="true"></i>
+                <i class="fa-solid fa-plus" aria-hidden="true"></i>
                 <span v-html="entityType.singular"></span>
             </a>
             <div class="flex gap-4 items-center justify-center flex-wrap">
@@ -469,7 +469,7 @@
                     :href="emptyState.publicUrl"
                     class="text-link flex gap-1 items-center"
                 >
-                    <i class="fa-regular fa-sparkles" aria-hidden="true"></i>
+                    <i class="fa-solid fa-sparkles" aria-hidden="true"></i>
                     <span v-html="emptyState.public"></span>
                 </a>
                 <a
@@ -478,7 +478,7 @@
                     class="text-link flex gap-1 items-center"
                     target="_blank"
                 >
-                    <i class="fa-regular fa-book" aria-hidden="true"></i>
+                    <i class="fa-solid fa-book" aria-hidden="true"></i>
                     <span v-html="emptyState.learn"></span>
                 </a>
             </div>
@@ -497,11 +497,11 @@
                     <div v-if="entityType.is_nested && !criteriaActive && !orderingComposable.ordering.value">
                         <div class="flex rounded-lg bg-base-200 p-0.5 gap-0.5">
                             <button type="button" class="flex min-h-10 flex-1 items-center justify-center gap-2 rounded-md px-2 text-sm" :class="nestingComposable.nested.value ? 'bg-base-100 text-base-content shadow-xs' : 'text-neutral-content'" :aria-pressed="nestingComposable.nested.value" @click="switchNestingMode(true)">
-                                <i class="fa-regular fa-layer-group" aria-hidden="true"></i>
+                                <i class="fa-solid fa-layer-group" aria-hidden="true"></i>
                                 <span v-html="i18n.nestShort"></span>
                             </button>
                             <button type="button" class="flex min-h-10 flex-1 items-center justify-center gap-2 rounded-md px-2 text-sm" :class="!nestingComposable.nested.value ? 'bg-base-100 text-base-content shadow-xs' : 'text-neutral-content'" :aria-pressed="!nestingComposable.nested.value" @click="switchNestingMode(false)">
-                                <i class="fa-regular fa-boxes-stacked" aria-hidden="true"></i>
+                                <i class="fa-solid fa-boxes-stacked" aria-hidden="true"></i>
                                 <span v-html="i18n.flattenShort"></span>
                             </button>
                         </div>
@@ -509,11 +509,11 @@
                     <div v-if="entityType.has_table && !orderingComposable.ordering.value">
                         <div class="flex rounded-lg bg-base-200 p-0.5 gap-0.5">
                             <button type="button" class="flex min-h-10 flex-1 items-center justify-center gap-2 rounded-md px-2 text-sm" :class="layoutComposable.isGrid() ? 'bg-base-100 text-base-content shadow-xs' : 'text-neutral-content'" :aria-pressed="layoutComposable.isGrid()" @click="switchLayoutMode(true)">
-                                <i class="fa-regular fa-grid-2" aria-hidden="true"></i>
+                                <i class="fa-solid fa-grid-2" aria-hidden="true"></i>
                                 <span v-html="i18n.gridShort"></span>
                             </button>
                             <button type="button" class="flex min-h-10 flex-1 items-center justify-center gap-2 rounded-md px-2 text-sm" :class="!layoutComposable.isGrid() ? 'bg-base-100 text-base-content shadow-xs' : 'text-neutral-content'" :aria-pressed="!layoutComposable.isGrid()" @click="switchLayoutMode(false)">
-                                <i class="fa-regular fa-list-ul" aria-hidden="true"></i>
+                                <i class="fa-solid fa-list-ul" aria-hidden="true"></i>
                                 <span v-html="i18n.listShort"></span>
                             </button>
                         </div>
@@ -587,7 +587,7 @@
                                     perPageComposable.isSubscriberOnly(n) &&
                                     !perPageComposable.isSubscriber.value
                                 "
-                                class="fa-regular fa-gem ml-1"
+                                class="fa-solid fa-gem ml-1"
                                 aria-hidden="true"
                             ></i>
                         </button>
@@ -623,8 +623,8 @@
                             <i
                                 :class="
                                     columnsComposable.isColumnVisible(col.key)
-                                        ? 'fa-regular fa-check text-primary'
-                                        : 'fa-regular fa-circle text-neutral-content'
+                                        ? 'fa-solid fa-check text-primary'
+                                        : 'fa-solid fa-circle text-neutral-content'
                                 "
                             ></i>
                         </div>
@@ -634,7 +634,7 @@
                         class="mt-1.5 px-2 py-1.5 hover:bg-base-200 rounded-lg flex items-center gap-2 text-xs text-base-content w-full"
                     >
                         <i
-                            class="fa-regular fa-rotate-left"
+                            class="fa-solid fa-rotate-left"
                             aria-hidden="true"
                         ></i>
                         <span v-html="i18n.resetDefaults"></span>
@@ -651,7 +651,7 @@
                     class="px-2 py-2 hover:bg-base-200 rounded-xl flex items-center gap-1.5 text-xs transition-all duration-150 text-base-content"
                 >
                     <i
-                        class="fa-regular fa-star text-neutral-content w-5"
+                        class="fa-solid fa-star text-neutral-content w-5"
                         aria-hidden="true"
                     ></i>
                     <span v-html="template.name"></span>
@@ -662,7 +662,7 @@
                     class="px-2 py-2 hover:bg-base-200 rounded-xl flex items-center gap-1.5 transition-all duration-150 text-base-content text-xs"
                 >
                     <i
-                        class="fa-regular fa-external-link text-neutral-content w-5"
+                        class="fa-solid fa-external-link text-neutral-content w-5"
                         aria-hidden="true"
                     ></i>
                     <span class="text-nowrap" v-html="i18n.templates"></span>
@@ -682,7 +682,7 @@
                     "
                     class="flex items-center gap-2 px-2 py-2 md:py-1 cursor-pointer text-nowrap hover:text-primary"
                 >
-                    <i class="fa-regular fa-lock" aria-hidden="true"></i>
+                    <i class="fa-solid fa-lock" aria-hidden="true"></i>
                     <span v-html="i18n.bulkPermissions"></span>
                 </button>
                 <button
@@ -691,7 +691,7 @@
                     class="flex items-center gap-2 px-2 py-2 md:py-1 cursor-pointer text-nowrap hover:text-primary"
                 >
                     <i
-                        class="fa-regular fa-exchange-alt"
+                        class="fa-solid fa-exchange-alt"
                         aria-hidden="true"
                     ></i>
                     <span v-html="i18n.bulkTransform"></span>
@@ -700,7 +700,7 @@
                     @click="bulkActions.bulkDialog(urls.copy, actionsBtn)"
                     class="flex items-center gap-2 px-2 py-2 md:py-1 cursor-pointer text-nowrap hover:text-primary"
                 >
-                    <i class="fa-regular fa-clone" aria-hidden="true"></i>
+                    <i class="fa-solid fa-clone" aria-hidden="true"></i>
                     <span v-html="i18n.bulkCopy"></span>
                 </button>
                 <button
@@ -708,7 +708,7 @@
                     @click="bulkActions.bulkDialog(urls.template, actionsBtn)"
                     class="flex items-center gap-2 px-2 py-2 md:py-1 cursor-pointer text-nowrap hover:text-primary"
                 >
-                    <i class="fa-regular fa-table" aria-hidden="true"></i>
+                    <i class="fa-solid fa-table" aria-hidden="true"></i>
                     <span v-html="i18n.bulkTemplate"></span>
                 </button>
                 <button
@@ -716,7 +716,7 @@
                     @click="bulkActions.bulkPrint(printForm, actionsBtn)"
                     class="flex items-center gap-2 px-2 py-2 md:py-1 cursor-pointer text-nowrap hover:text-primary"
                 >
-                    <i class="fa-regular fa-print" aria-hidden="true"></i>
+                    <i class="fa-solid fa-print" aria-hidden="true"></i>
                     <span v-html="i18n.bulkPrint"></span>
                 </button>
                 <button
@@ -724,7 +724,7 @@
                     @click="bulkActions.bulkDialog(urls.delete, actionsBtn)"
                     class="flex items-center gap-2 px-2 py-2 md:py-1 cursor-pointer text-error-content hover:bg-error rounded"
                 >
-                    <i class="fa-regular fa-trash-can" aria-hidden="true"></i>
+                    <i class="fa-solid fa-trash-can" aria-hidden="true"></i>
                     <span v-html="i18n.bulkDelete"></span>
                 </button>
             </div>

@@ -357,7 +357,7 @@ it('renders square preview cards, metadata, audio player, and external links on 
         ->assertDontSee('entity-empty-state')
         ->assertSee('aspect-square', false)
         ->assertSee($imageAsset->imageUrl(), false)
-        ->assertSee('fa-regular fa-thumbtack', false)
+        ->assertSee('fa-solid fa-thumbtack', false)
         ->assertSee(Number::fileSize(524288))
         ->assertSee('<audio', false)
         ->assertSee('example.com');

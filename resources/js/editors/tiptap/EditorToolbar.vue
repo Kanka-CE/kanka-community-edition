@@ -129,9 +129,9 @@ const insertMentionTrigger = () => {
                             class="flex items-center gap-1 text-xs"
                             :title="t('insert', 'Insert')"
                         >
-                            <i class="fa-regular fa-plus" aria-hidden="true" />
+                            <i class="fa-solid fa-plus" aria-hidden="true" />
                             <span class="hidden sm:inline">{{ t('insert', 'Insert') }}</span>
-                            <i class="fa-regular fa-chevron-down text-[10px]" aria-hidden="true" />
+                            <i class="fa-solid fa-chevron-down text-[10px]" aria-hidden="true" />
                         </button>
                         <div
                             v-show="showInsertDropdown"
@@ -144,7 +144,7 @@ const insertMentionTrigger = () => {
                                 @click.prevent="insertAction(() => editor.commands.openGallery())"
                                 class="w-full text-left px-3 py-2 hover:bg-base-200 text-neutral-content text-xs flex items-center gap-2"
                             >
-                                <i class="fa-regular fa-images w-4 text-center" aria-hidden="true" />
+                                <i class="fa-solid fa-images w-4 text-center" aria-hidden="true" />
                                 {{ t('gallery', 'Gallery') }}
                             </button>
                             <button
@@ -153,7 +153,7 @@ const insertMentionTrigger = () => {
                                 @click.prevent="insertAction(() => editor.commands.uploadMedia())"
                                 class="w-full text-left px-3 py-2 hover:bg-base-200 text-neutral-content text-xs flex items-center gap-2"
                             >
-                                <i class="fa-regular fa-upload w-4 text-center" aria-hidden="true" />
+                                <i class="fa-solid fa-upload w-4 text-center" aria-hidden="true" />
                                 {{ t('slash_upload_title', 'Insert Media') }}
                             </button>
                             <button
@@ -161,7 +161,7 @@ const insertMentionTrigger = () => {
                                 @click.prevent="insertAction(() => emit('open-image-url'))"
                                 class="w-full text-left px-3 py-2 hover:bg-base-200 text-neutral-content text-xs flex items-center gap-2"
                             >
-                                <i class="fa-regular fa-image w-4 text-center" aria-hidden="true" />
+                                <i class="fa-solid fa-image w-4 text-center" aria-hidden="true" />
                                 {{ t('slash_image_url_title', 'Image from URL') }}
                             </button>
                             <button
@@ -169,7 +169,7 @@ const insertMentionTrigger = () => {
                                 @click.prevent="insertAction(insertTable)"
                                 class="w-full text-left px-3 py-2 hover:bg-base-200 text-neutral-content text-xs flex items-center gap-2"
                             >
-                                <i class="fa-regular fa-table w-4 text-center" aria-hidden="true" />
+                                <i class="fa-solid fa-table w-4 text-center" aria-hidden="true" />
                                 {{ t('slash_table_title', 'Table') }}
                             </button>
                             <button
@@ -177,7 +177,7 @@ const insertMentionTrigger = () => {
                                 @click.prevent="insertAction(insertHorizontalRule)"
                                 class="w-full text-left px-3 py-2 hover:bg-base-200 text-neutral-content text-xs flex items-center gap-2"
                             >
-                                <i class="fa-regular fa-minus w-4 text-center" aria-hidden="true" />
+                                <i class="fa-solid fa-minus w-4 text-center" aria-hidden="true" />
                                 {{ t('horizontal_rule', 'Horizontal Rule') }}
                             </button>
                             <button
@@ -185,7 +185,7 @@ const insertMentionTrigger = () => {
                                 @click.prevent="insertAction(insertToc)"
                                 class="w-full text-left px-3 py-2 hover:bg-base-200 text-neutral-content text-xs flex items-center gap-2"
                             >
-                                <i class="fa-regular fa-list-tree w-4 text-center" aria-hidden="true" />
+                                <i class="fa-solid fa-list-tree w-4 text-center" aria-hidden="true" />
                                 {{ t('table_of_contents', 'Table of Contents') }}
                             </button>
                             <button
@@ -193,7 +193,7 @@ const insertMentionTrigger = () => {
                                 @click.prevent="insertAction(() => emit('open-embed'))"
                                 class="w-full text-left px-3 py-2 hover:bg-base-200 text-neutral-content text-xs flex items-center gap-2"
                             >
-                                <i class="fa-regular fa-photo-film w-4 text-center" aria-hidden="true" />
+                                <i class="fa-solid fa-photo-film w-4 text-center" aria-hidden="true" />
                                 {{ t('slash_embed_title', 'Embed') }}
                             </button>
                             <button
@@ -201,7 +201,7 @@ const insertMentionTrigger = () => {
                                 @click.prevent="insertAction(insertCodeBlock)"
                                 class="w-full text-left px-3 py-2 hover:bg-base-200 text-neutral-content text-xs flex items-center gap-2"
                             >
-                                <i class="fa-regular fa-code w-4 text-center" aria-hidden="true" />
+                                <i class="fa-solid fa-code w-4 text-center" aria-hidden="true" />
                                 {{ t('code_block', 'Code Block') }}
                             </button>
                             <button
@@ -210,7 +210,7 @@ const insertMentionTrigger = () => {
                                 @click.prevent="insertAction(insertMentionTrigger)"
                                 class="w-full text-left px-3 py-2 hover:bg-base-200 text-neutral-content text-xs flex items-center gap-2"
                             >
-                                <i class="fa-regular fa-at w-4 text-center" aria-hidden="true" />
+                                <i class="fa-solid fa-at w-4 text-center" aria-hidden="true" />
                                 {{ t('mention', 'Mention (@)') }}
                             </button>
                         </div>
@@ -227,7 +227,7 @@ const insertMentionTrigger = () => {
                     :class="[buttonClass(false), !editor.can().undo() ? 'opacity-40 pointer-events-none' : '']"
                     :title="t('undo', 'Undo')"
                 >
-                    <i class="fa-regular fa-rotate-left" :aria-label="t('undo', 'Undo')" />
+                    <i class="fa-solid fa-rotate-left" :aria-label="t('undo', 'Undo')" />
                 </button>
                 <button
                     type="button"
@@ -236,7 +236,7 @@ const insertMentionTrigger = () => {
                     :class="[buttonClass(false), !editor.can().redo() ? 'opacity-40 pointer-events-none' : '']"
                     :title="t('redo', 'Redo')"
                 >
-                    <i class="fa-regular fa-rotate-right" :aria-label="t('redo', 'Redo')" />
+                    <i class="fa-solid fa-rotate-right" :aria-label="t('redo', 'Redo')" />
                 </button>
 
                 <span class="w-px h-4 bg-base-content/20 mx-1" />
@@ -247,7 +247,7 @@ const insertMentionTrigger = () => {
                     :class="buttonClass(false)"
                     :title="t('source_mode', 'Source Mode')"
                 >
-                    <i class="fa-regular fa-code" :aria-label="t('source_mode', 'Source Mode')" />
+                    <i class="fa-solid fa-code" :aria-label="t('source_mode', 'Source Mode')" />
                 </button>
                 <button
                     type="button"
@@ -256,7 +256,7 @@ const insertMentionTrigger = () => {
                     :title="isFullscreen ? t('exit_fullscreen', 'Exit fullscreen') : t('fullscreen', 'Fullscreen')"
                 >
                     <i
-                        class="fa-regular"
+                        class="fa-solid"
                         :class="isFullscreen ? 'fa-compress' : 'fa-expand'"
                         :aria-label="isFullscreen ? t('exit_fullscreen', 'Exit fullscreen') : t('fullscreen', 'Fullscreen')"
                     />
@@ -267,7 +267,7 @@ const insertMentionTrigger = () => {
                     :class="buttonClass(false)"
                     :title="t('hide_toolbar', 'Hide toolbar')"
                 >
-                    <i class="fa-regular fa-chevron-up" :aria-label="t('hide_toolbar', 'Hide toolbar')" />
+                    <i class="fa-solid fa-chevron-up" :aria-label="t('hide_toolbar', 'Hide toolbar')" />
                 </button>
             </div>
         </div>

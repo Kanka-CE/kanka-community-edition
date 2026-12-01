@@ -32,11 +32,11 @@ $anyVisibleCount = $modules->filter(
                 ]) }}
             </a>
             <a href="{{ route('dashboard', [$campaign, 'goal' => 'incognito']) }}" target="_blank" class="btn2 btn-sm">
-                <x-icon class="fa-regular fa-eye" />
+                <x-icon class="fa-solid fa-eye" />
                 {!! __('campaigns/roles.public.helpers.preview') !!}
             </a>
             <a href="https://www.youtube.com/watch?v=VpY_D2PAguM" target="_blank" class="btn2 btn-sm btn-ghost">
-                <x-icon class="fa-regular fa-circle-play" />
+                <x-icon class="fa-solid fa-circle-play" />
                 {{ __('general.tutorial') }}
             </a>
         </x-slot>

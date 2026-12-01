@@ -6,17 +6,17 @@
     >
         <header class="flex items-center justify-between p-4 md:p-5">
             <div class="flex items-center gap-2 text-error-content">
-                <i class="fa-regular fa-triangle-exclamation" aria-hidden="true"></i>
+                <i class="fa-solid fa-triangle-exclamation" aria-hidden="true"></i>
                 <h4 class="text-lg font-medium">{{ trans('delete_title') }}</h4>
             </div>
             <button type="button" class="text-base-content cursor-pointer" @click="close" :aria-label="trans('cancel')">
-                <i class="fa-regular fa-circle-xmark text-lg" aria-hidden="true"></i>
+                <i class="fa-solid fa-circle-xmark text-lg" aria-hidden="true"></i>
             </button>
         </header>
 
         <article class="px-4 md:px-6 pb-4 flex flex-col gap-3 max-h-[65vh] overflow-y-auto text-sm">
             <div v-if="loading" class="py-8 flex items-center justify-center gap-2 text-neutral-content">
-                <i class="fa-solid fa-spinner fa-spin" aria-hidden="true"></i>
+                <i class="fa-solid fa-spinner fa-spinner" aria-hidden="true"></i>
                 <span>{{ trans('checking_usage') }}</span>
             </div>
 
@@ -32,13 +32,13 @@
                 </div>
 
                 <div v-if="preview.total_folders > 0" class="alert alert-warning p-3 rounded-xl text-xs">
-                    <i class="fa-regular fa-folder-open mr-1.5" aria-hidden="true"></i>
+                    <i class="fa-solid fa-folder-open mr-1.5" aria-hidden="true"></i>
                     {{ trans('delete_folder_warning') }}
                 </div>
 
                 <div v-if="preview.has_entry_mentions" class="alert alert-error p-3 rounded-xl text-xs flex flex-col gap-2">
                     <div class="font-medium flex items-start gap-2">
-                        <i class="fa-regular fa-link-slash mt-0.5 shrink-0" aria-hidden="true"></i>
+                        <i class="fa-solid fa-link-slash mt-0.5 shrink-0" aria-hidden="true"></i>
                         <span>{{ trans('delete_entry_warning') }}</span>
                     </div>
                     <div class="flex flex-wrap gap-1.5">
@@ -102,7 +102,7 @@
                 :disabled="loading || deleting"
                 @click="$emit('confirm')"
             >
-                <i v-if="deleting" class="fa-solid fa-spinner fa-spin" aria-hidden="true"></i>
+                <i v-if="deleting" class="fa-solid fa-spinner fa-spinner" aria-hidden="true"></i>
                 <span>{{ trans('delete_permanently') }}</span>
             </button>
         </footer>

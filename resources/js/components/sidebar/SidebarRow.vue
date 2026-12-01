@@ -76,7 +76,7 @@
                                 :href="bookmarksUrl"
                                 class="text-link inline-flex items-center gap-1 font-medium"
                             >
-                                <i class="fa-regular fa-bookmark" aria-hidden="true"></i>
+                                <i class="fa-solid fa-book-bookmark" aria-hidden="true"></i>
                                 <span>{{ i18n.manageBookmarks }}</span>
                             </a>
                         </div>
@@ -94,7 +94,7 @@
                     :title="inaccessibleTooltip"
                     :aria-label="inaccessibleTooltip"
                 >
-                    <i class="fa-regular fa-eye-slash" aria-hidden="true"></i>
+                    <i class="fa-solid fa-eye-slash" aria-hidden="true"></i>
                 </span>
             </div>
         </template>
@@ -139,7 +139,7 @@
                     :title="i18n.removeSectionItems"
                     @click="$emit('hide-all')"
                 >
-                    <i class="fa-regular fa-eye-slash text-xs"></i>
+                    <i class="fa-solid fa-eye-slash text-xs"></i>
                 </button>
             </div>
 

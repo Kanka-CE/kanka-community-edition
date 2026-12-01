@@ -6,7 +6,7 @@
 <aside class="main-sidebar main-sidebar-placeholder z-840 flex flex-col transition-all duration-150 @can('member', $campaign)main-sidebar-member @else main-sidebar-public @endif" @if ($campaign->image) style="--sidebar-placeholder: url('{{ Img::for($campaign->image)->crop(240, 144)->url() }}')" @endif>
     <div class="flex shrink-0 items-center gap-2 px-3 py-2 md:hidden">
         <button type="button" class="flex min-h-11 items-center gap-2 rounded-lg px-2" data-mobile-navigation="close">
-            <x-icon class="fa-regular fa-angle-left" />
+            <x-icon class="fa-solid fa-angle-left" />
             {{ __('crud.actions.back') }}
         </button>
     </div>

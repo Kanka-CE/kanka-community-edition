@@ -1,9 +1,9 @@
 <div class="flex gap-1 text-base">
     <div class="w-8 shrink-0 text-center">
         @if (auth()->user()->hasLegacyBoosterNomenclature())
-            <x-icon class="fa-regular fa-rocket text-boost" />
+            <x-icon class="fa-solid fa-rocket text-boost" />
         @else
-            <x-icon class="fa-regular fa-gem text-boost" />
+            <x-icon class="fa-solid fa-gem text-boost" />
         @endif
     </div>
 
@@ -23,7 +23,7 @@
 
 <div class="flex gap-1">
     <div class="w-8 shrink-0 text-center">
-        <x-icon class="fa-regular fa-image" />
+        <x-icon class="fa-solid fa-image" />
     </div>
     {{ __('tiers.features.file_size', ['size' => config('limits.filesize.image.elemental') . ' MiB']) }}
 </div>
@@ -45,7 +45,7 @@
 
 <div class="flex gap-1">
     <div class="w-8 shrink-0 text-center">
-        <x-icon class="fa-regular fa-globe" />
+        <x-icon class="fa-solid fa-globe" />
     </div>
     <a href="https://docs.kanka.io/en/latest/features/campaigns/custom-domain.html" class="text-link" target="_blank" rel="noopener noreferrer">
         {{ __('tiers.features.custom_domain') }}

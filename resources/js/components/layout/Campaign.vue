@@ -13,13 +13,13 @@
                 class="size-full cover-background"
                 :style="{ backgroundImage: `url(${campaign.image})` }"
             ></div>
-            <i v-else class="fa-regular fa-earth-americas text-base-content/45 text-sm" aria-hidden="true"></i>
+            <i v-else class="fa-solid fa-earth-americas text-base-content/45 text-sm" aria-hidden="true"></i>
         </div>
         <span class="grow min-w-0 truncate text-sm" v-html="campaign.name"></span>
         <div class="flex items-center gap-2 shrink-0">
             <i
                 v-if="campaign.is_boosted"
-                class="fa-regular fa-gem text-boost text-xs"
+                class="fa-solid fa-gem text-boost text-xs"
                 aria-label="Premium campaign"
             ></i>
             <i

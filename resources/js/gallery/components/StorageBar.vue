@@ -3,7 +3,7 @@
         <div class="flex flex-col gap-1.5 grow min-w-0">
             <div class="flex items-center justify-between gap-2 text-sm">
                 <div class="flex items-center gap-2 font-semibold">
-                    <i class="fa-regular fa-cloud text-base text-primary" aria-hidden="true"></i>
+                    <i class="fa-solid fa-cloud text-base text-primary" aria-hidden="true"></i>
                     <span>{{ trans('storage') }}</span>
                 </div>
                 <div class="text-xs sm:text-sm text-base-content/80 tabular-nums">
@@ -25,7 +25,7 @@
                 @click="$emit('cleanup')"
                 :title="trans('cleanup_unused')"
             >
-                <i class="fa-regular fa-broom-wide" aria-hidden="true"></i>
+                <i class="fa-solid fa-broom-wide" aria-hidden="true"></i>
                 <span class="hidden md:inline">{{ trans('cleanup_unused') }}</span>
                 <span class="md:hidden">{{ trans('usage_unused') }}</span>
             </button>
@@ -34,7 +34,7 @@
                 :href="upgradeLink"
                 class="btn2 btn-primary btn-sm"
             >
-                <i class="fa-regular fa-gem" aria-hidden="true"></i>
+                <i class="fa-solid fa-gem" aria-hidden="true"></i>
                 <span>{{ trans('upgrade') }}</span>
             </a>
         </div>

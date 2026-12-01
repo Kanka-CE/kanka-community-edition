@@ -2,8 +2,8 @@
     <button type="button" class="sidebar-section-title text-left cursor-pointer user-select element-toggle group flex items-center justify-between gap-2 w-full" data-animate="collapse" data-target="#sidebar-history" aria-expanded="true" aria-controls="sidebar-history">
         <span class="text-xs font-semibold uppercase tracking-wider">{{ __('entities/profile.history') }}</span>
         <span class="text-xs shrink-0">
-            <x-icon class="fa-regular fa-chevron-up icon-show transition-transform duration-200 group-hover:-translate-y-0.5" />
-            <x-icon class="fa-regular fa-chevron-down icon-hide transition-transform duration-200 group-hover:translate-y-0.5" />
+            <x-icon class="fa-solid fa-chevron-up icon-show transition-transform duration-200 group-hover:-translate-y-0.5" />
+            <x-icon class="fa-solid fa-chevron-down icon-hide transition-transform duration-200 group-hover:translate-y-0.5" />
         </span>
     </button>
     <div class="sidebar-elements overflow-hidden" id="sidebar-history">
@@ -24,7 +24,7 @@
             @endif
             @can('update', $entity)
                 <a href="{{ route('entities.logs', [$campaign, $entity]) }}" title="{{ __('crud.history.view') }}" class="print-none text-link">
-                    <x-icon class="fa-regular fa-history" />
+                    <x-icon class="fa-solid fa-history" />
                     <span>{{ __('crud.history.view') }}</span>
                 </a>
             @endcan

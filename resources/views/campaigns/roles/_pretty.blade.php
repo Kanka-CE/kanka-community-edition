@@ -9,32 +9,32 @@ $actionMeta = [
     [
         'id' => \App\Models\CampaignPermission::ACTION_READ,
         'label' => __('campaigns.roles.permissions.actions.read'),
-        'icon' => 'fa-regular fa-eye',
+        'icon' => 'fa-solid fa-eye',
     ],
     [
         'id' => \App\Models\CampaignPermission::ACTION_EDIT,
         'label' => __('campaigns.roles.permissions.actions.edit'),
-        'icon' => 'fa-regular fa-pen',
+        'icon' => 'fa-solid fa-pen',
     ],
     [
         'id' => \App\Models\CampaignPermission::ACTION_ADD,
         'label' => __('campaigns.roles.permissions.actions.add'),
-        'icon' => 'fa-regular fa-plus-square',
+        'icon' => 'fa-solid fa-plus-square',
     ],
     [
         'id' => \App\Models\CampaignPermission::ACTION_DELETE,
         'label' => __('campaigns.roles.permissions.actions.delete'),
-        'icon' => 'fa-regular fa-trash-alt',
+        'icon' => 'fa-solid fa-trash-alt',
     ],
     [
         'id' => \App\Models\CampaignPermission::ACTION_POSTS,
         'label' => __('campaigns.roles.permissions.actions.articles'),
-        'icon' => 'fa-regular fa-file',
+        'icon' => 'fa-solid fa-file',
     ],
     [
         'id' => \App\Models\CampaignPermission::ACTION_PERMS,
         'label' => __('campaigns.roles.permissions.actions.permission'),
-        'icon' => 'fa-regular fa-cog',
+        'icon' => 'fa-solid fa-cog',
     ],
 ];
 
@@ -224,7 +224,7 @@ $initialState = [
                     class="btn2 btn-xs ml-1"
                     :class="showAdvanced ? 'btn-primary' : 'btn-ghost'"
                 >
-                    <x-icon class="fa-regular fa-sliders" />
+                    <x-icon class="fa-solid fa-sliders" />
                     {{ __('campaigns/roles.standard.advanced.toggle') }}
                 </button>
             </div>

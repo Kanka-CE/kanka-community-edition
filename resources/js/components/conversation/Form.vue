@@ -43,7 +43,7 @@
                 {{ trans.cancel }}
             </button>
             <button type="submit" class="btn2 btn-sm btn-primary" :disabled="blocked || !body.trim()">
-                <i v-if="busy" class="fa-solid fa-spinner fa-spin" aria-hidden="true"></i>
+                <i v-if="busy" class="fa-solid fa-spinner fa-spinner" aria-hidden="true"></i>
                 <i v-else-if="!editing" class="fa-solid fa-paper-plane" aria-hidden="true"></i>
                 {{ editing ? (busy ? trans.saving : trans.save) : (busy ? trans.sending : trans.send) }}
             </button>

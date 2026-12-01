@@ -56,7 +56,7 @@ defineExpose({ open, close })
             <div class="flex items-center justify-between p-4">
                 <h2 class="text-base font-semibold">{{ t('insert_image_url', 'Insert Image from URL') }}</h2>
                 <button type="button" @click="close" class="btn2 btn-ghost btn-sm" :aria-label="t('cancel', 'Cancel')">
-                    <i class="fa-regular fa-times" aria-hidden="true"></i>
+                    <i class="fa-solid fa-times" aria-hidden="true"></i>
                 </button>
             </div>
 

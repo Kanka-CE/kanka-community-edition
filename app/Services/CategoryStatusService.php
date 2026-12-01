@@ -20,7 +20,7 @@ class CategoryStatusService
     {
         return [
             'label' => ['required', 'string', 'max:45'],
-            'icon' => ['nullable', 'string', 'max:100', 'regex:/^(?:(?:fa-regular|fa-solid|fa-light|fa-thin|fa-duotone|fa-brands) )?fa-[a-z0-9-]+$/'],
+            'icon' => ['nullable', 'string', 'max:100', 'regex:/^(?:(?:fa-solid|fa-solid|fa-light|fa-thin|fa-solid|fa-brands) )?fa-[a-z0-9-]+$/'],
             'is_default' => ['sometimes', 'boolean'],
         ];
     }

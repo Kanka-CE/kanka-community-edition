@@ -27,7 +27,7 @@
         >
             <div class="flex flex-wrap items-center gap-2">
                 <div class="flex min-w-[200px] grow items-center gap-2 rounded-lg border border-base-300 bg-base-100 px-3 focus-within:outline-2 focus-within:outline-primary/30">
-                    <i class="fa-regular fa-magnifying-glass pointer-events-none shrink-0 text-sm text-neutral-content" aria-hidden="true" />
+                    <i class="fa-solid fa-magnifying-glass pointer-events-none shrink-0 text-sm text-neutral-content" aria-hidden="true" />
                     <input
                         v-model="searchTerm"
                         type="search"
@@ -42,7 +42,7 @@
                         :aria-label="trans('filter_clear')"
                         @click="searchTerm = ''"
                     >
-                        <i class="fa-regular fa-xmark" aria-hidden="true" />
+                        <i class="fa-solid fa-xmark" aria-hidden="true" />
                     </button>
                 </div>
 
@@ -101,7 +101,7 @@
                         class="btn2 btn-ghost btn-xs"
                         @click="clearFilters"
                     >
-                        <i class="fa-regular fa-xmark" aria-hidden="true" />
+                        <i class="fa-solid fa-xmark" aria-hidden="true" />
                         <span>{{ trans('filter_clear') }}</span>
                     </button>
                 </div>
@@ -114,7 +114,7 @@
                         :disabled="visibleRecoverableModels.length === 0"
                         @click="selectAll"
                     >
-                        <i class="fa-regular fa-list-check" aria-hidden="true" />
+                        <i class="fa-solid fa-list-check" aria-hidden="true" />
                         <span>{{ trans('select_all') }}</span>
                     </button>
                     <template v-else>
@@ -124,7 +124,7 @@
                             :disabled="recovering"
                             @click="deselectAll"
                         >
-                            <i class="fa-regular fa-xmark" aria-hidden="true" />
+                            <i class="fa-solid fa-xmark" aria-hidden="true" />
                             <span>{{ trans('deselect_all') }}</span>
                         </button>
                         <button
@@ -133,8 +133,8 @@
                             :disabled="recovering"
                             @click="bulkRecover"
                         >
-                            <i v-if="recovering" class="fa-solid fa-spinner fa-spin" aria-hidden="true" />
-                            <i v-else class="fa-regular fa-rotate-left" aria-hidden="true" />
+                            <i v-if="recovering" class="fa-solid fa-spinner fa-spinner" aria-hidden="true" />
+                            <i v-else class="fa-solid fa-rotate-left" aria-hidden="true" />
                             <span>{{ trans('restore_selected') }} ({{ selectedCount }})</span>
                         </button>
                     </template>
@@ -147,7 +147,7 @@
             class="border border-dashed border-neutral-content rounded-lg shadow-xs bg-box p-6 text-center"
         >
             <div class="mx-auto max-w-2xl lg:p-4 flex flex-col items-center gap-2">
-                <i class="fa-regular fa-clock-rotate-left text-3xl text-neutral-content mb-1" aria-hidden="true" />
+                <i class="fa-solid fa-clock-rotate-left text-3xl text-neutral-content mb-1" aria-hidden="true" />
                 <div class="font-bold text-lg">{{ trans('empty_title') }}</div>
                 <p class="text-neutral-content mb-2">{{ trans('empty') }}</p>
             </div>
@@ -158,11 +158,11 @@
             class="border border-dashed border-neutral-content rounded-lg shadow-xs bg-box p-6 text-center"
         >
             <div class="mx-auto max-w-2xl lg:p-4 flex flex-col items-center gap-2">
-                <i class="fa-regular fa-filter-slash text-3xl text-neutral-content mb-1" aria-hidden="true" />
+                <i class="fa-solid fa-filter-circle-xmark text-3xl text-neutral-content mb-1" aria-hidden="true" />
                 <div class="font-bold text-lg">{{ trans('no_results_title') }}</div>
                 <p class="text-neutral-content mb-2">{{ trans('no_results') }}</p>
                 <button type="button" class="btn2 btn-default btn-sm" @click="clearFilters">
-                    <i class="fa-regular fa-xmark" aria-hidden="true" />
+                    <i class="fa-solid fa-xmark" aria-hidden="true" />
                     <span>{{ trans('filter_clear') }}</span>
                 </button>
             </div>
@@ -183,11 +183,11 @@
     <dialog ref="premiumDialog" class="dialog rounded-2xl text-center" v-if="initiated">
         <header class="flex gap-6 items-center p-4 md:p-6 justify-between">
             <h4 class="flex items-center gap-2 text-lg font-normal">
-                <i class="fa-regular fa-gem text-primary" aria-hidden="true" />
+                <i class="fa-solid fa-gem text-primary" aria-hidden="true" />
                 <span>{{ trans('premium_title') }}</span>
             </h4>
             <button type="button" class="text-base-content" @click="closeModal(premiumDialog)" title="Close">
-                <i class="fa-regular fa-circle-xmark" aria-hidden="true" />
+                <i class="fa-solid fa-circle-xmark" aria-hidden="true" />
                 <span class="sr-only">Close</span>
             </button>
         </header>
@@ -200,7 +200,7 @@
             <menu>
                 <a :href="upgradeLink" class="btn2 btn-primary">
                     <span>{{ trans('upgrade') }}</span>
-                    <i class="fa-regular fa-arrow-right" aria-hidden="true" />
+                    <i class="fa-solid fa-arrow-right" aria-hidden="true" />
                 </a>
             </menu>
         </footer>

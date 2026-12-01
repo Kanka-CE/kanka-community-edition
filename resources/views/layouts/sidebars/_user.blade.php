@@ -10,7 +10,7 @@
                 class="w-full rounded-[var(--sidebar-radius)] bg-warning hover:bg-warning/90 text-warning-content px-3 py-2.5 flex items-center justify-between gap-2 text-sm font-semibold transition-colors cursor-pointer"
             >
                 <span class="truncate">{{ __('campaigns.members.impersonating.acting_as', ['name' => auth()->user()->name]) }}</span>
-                <x-icon class="fa-regular fa-angle-right shrink-0" />
+                <x-icon class="fa-solid fa-angle-right shrink-0" />
             </button>
         @else
             @php
@@ -35,14 +35,14 @@
                         </div>
                     @elseif ($isDefaultAvatar)
                         <div class="size-8 rounded-lg flex items-center justify-center">
-                            <x-icon class="fa-regular fa-circle-user text-2xl text-base-content/80" />
+                            <x-icon class="fa-solid fa-circle-user text-2xl text-base-content/80" />
                         </div>
                     @else
                         <div class="size-8 rounded-lg cover-background" style="background-image: url('{{ $avatar }}')"></div>
                     @endif
                 </div>
                 <span class="truncate text-sm font-medium grow">{{ auth()->user()->name }}</span>
-                <x-icon class="fa-regular fa-angle-right text-xs text-base-content/50 shrink-0" />
+                <x-icon class="fa-solid fa-angle-right text-xs text-base-content/50 shrink-0" />
             </button>
         @endif
     @else

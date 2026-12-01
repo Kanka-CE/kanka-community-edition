@@ -14,7 +14,7 @@
                 :disabled="pagination.current_page <= 1"
                 @click="$emit('page', pagination.current_page - 1)"
             >
-                <i class="fa-regular fa-chevron-left" aria-hidden="true"></i>
+                <i class="fa-solid fa-chevron-left" aria-hidden="true"></i>
                 <span class="hidden sm:inline">{{ trans('previous') }}</span>
             </button>
 
@@ -38,7 +38,7 @@
                 @click="$emit('page', pagination.current_page + 1)"
             >
                 <span class="hidden sm:inline">{{ trans('next') }}</span>
-                <i class="fa-regular fa-chevron-right" aria-hidden="true"></i>
+                <i class="fa-solid fa-chevron-right" aria-hidden="true"></i>
             </button>
         </div>
 

@@ -111,7 +111,7 @@ class CustomDomainService
         $campaignDomain->loadMissing(['campaign', 'user']);
         $campaignDomain->user?->notify(new Header(
             'campaign.custom_domain.activated',
-            'fa-regular fa-globe',
+            'fa-solid fa-globe',
             'green',
             [
                 'domain' => $campaignDomain->domain,
@@ -132,7 +132,7 @@ class CustomDomainService
         $campaignDomain->loadMissing(['campaign', 'user']);
         $campaignDomain->user?->notify(new Header(
             'campaign.custom_domain.suspended',
-            'fa-regular fa-globe',
+            'fa-solid fa-globe',
             'orange',
             [
                 'domain' => $campaignDomain->domain,
@@ -162,7 +162,7 @@ class CustomDomainService
         $campaignDomain->loadMissing(['campaign', 'user']);
         $campaignDomain->user?->notify(new Header(
             'campaign.custom_domain.grace_period',
-            'fa-regular fa-globe',
+            'fa-solid fa-globe',
             'orange',
             [
                 'domain' => $campaignDomain->domain,

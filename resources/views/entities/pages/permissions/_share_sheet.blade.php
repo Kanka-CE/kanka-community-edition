@@ -97,15 +97,15 @@
                     :class="isPrivate ? 'border-primary bg-primary/5' : 'border-base-300 hover:bg-base-200/40'"
                     class="rounded-xl border p-3 flex gap-2.5 items-start text-left cursor-pointer transition-colors"
                 >
-                    <x-icon class="fa-regular fa-lock mt-0.5 text-sm" />
+                    <x-icon class="fa-solid fa-lock mt-0.5 text-sm" />
                     <div class="flex flex-col gap-0.5 grow min-w-0">
                         <span class="font-medium text-sm">{{ __('entities/permissions.toggle.private.title') }}</span>
                         <span class="text-xs text-neutral-content">
                             {{ __('entities/permissions.toggle.private.description', ['admin' => $campaign->adminRoleName()]) }}
                         </span>
                     </div>
-                    <i class="fa-solid fa-spinner fa-spin text-neutral-content text-xs mt-1" x-show="savingPrivacy && !isPrivate" x-cloak aria-hidden="true"></i>
-                    <i class="fa-regular fa-check text-primary text-sm mt-0.5" x-show="isPrivate" x-cloak aria-hidden="true"></i>
+                    <i class="fa-solid fa-spinner fa-spinner text-neutral-content text-xs mt-1" x-show="savingPrivacy && !isPrivate" x-cloak aria-hidden="true"></i>
+                    <i class="fa-solid fa-check text-primary text-sm mt-0.5" x-show="isPrivate" x-cloak aria-hidden="true"></i>
                 </button>
 
                 <button
@@ -114,15 +114,15 @@
                     :class="!isPrivate ? 'border-primary bg-primary/5' : 'border-base-300 hover:bg-base-200/40'"
                     class="rounded-xl border p-3 flex gap-2.5 items-start text-left cursor-pointer transition-colors"
                 >
-                    <x-icon class="fa-regular fa-lock-open mt-0.5 text-sm" />
+                    <x-icon class="fa-solid fa-lock-open mt-0.5 text-sm" />
                     <div class="flex flex-col gap-0.5 grow min-w-0">
                         <span class="font-medium text-sm">{{ __('entities/permissions.toggle.public.title') }}</span>
                         <span class="text-xs text-neutral-content">
                             {{ __('entities/permissions.toggle.public.description') }}
                         </span>
                     </div>
-                    <i class="fa-solid fa-spinner fa-spin text-neutral-content text-xs mt-1" x-show="savingPrivacy && isPrivate" x-cloak aria-hidden="true"></i>
-                    <i class="fa-regular fa-check text-primary text-sm mt-0.5" x-show="!isPrivate" x-cloak aria-hidden="true"></i>
+                    <i class="fa-solid fa-spinner fa-spinner text-neutral-content text-xs mt-1" x-show="savingPrivacy && isPrivate" x-cloak aria-hidden="true"></i>
+                    <i class="fa-solid fa-check text-primary text-sm mt-0.5" x-show="!isPrivate" x-cloak aria-hidden="true"></i>
                 </button>
             </div>
         </div>
@@ -132,7 +132,7 @@
         <div class="flex flex-col gap-5 transition-opacity duration-150" :class="{ 'opacity-60': isPrivate }">
             @if ($canTogglePrivacy)
                 <div x-show="isPrivate" x-cloak class="rounded-lg bg-base-200 px-3 py-2 text-xs text-neutral-content flex items-center gap-2">
-                    <x-icon class="fa-regular fa-circle-info shrink-0" />
+                    <x-icon class="fa-solid fa-circle-info shrink-0" />
                     <span>{{ __('entities/permissions.share.overridden_private') }}</span>
                 </div>
             @endif
@@ -157,7 +157,7 @@
                                             <span class="truncate" x-text="role.name"></span>
                                         </template>
                                         <template x-if="role.public_warning">
-                                            <i class="fa-regular fa-exclamation-triangle text-accent text-xs" data-toggle="tooltip" data-title="{{ __('campaigns.roles.permissions.helpers.not_public') }}" aria-hidden="true"></i>
+                                            <i class="fa-solid fa-exclamation-triangle text-accent text-xs" data-toggle="tooltip" data-title="{{ __('campaigns.roles.permissions.helpers.not_public') }}" aria-hidden="true"></i>
                                         </template>
                                     </div>
                                     <span class="text-xs text-neutral-content" x-text="role.inherited[1] ? '{{ __('entities/permissions.share.inherited_allow') }}' : '{{ __('entities/permissions.share.inherited_deny') }}'"></span>
@@ -298,7 +298,7 @@
                                         title="{{ __('entities/permissions.share.remove') }}"
                                         aria-label="{{ __('entities/permissions.share.remove') }}"
                                     >
-                                        <x-icon class="fa-regular fa-xmark" />
+                                        <x-icon class="fa-solid fa-xmark" />
                                     </button>
                                 </div>
                             </div>
@@ -331,9 +331,9 @@
                     @click="showAdvanced = !showAdvanced"
                     class="text-xs text-link hover:underline flex items-center gap-1.5 cursor-pointer"
                 >
-                    <x-icon class="fa-regular fa-sliders" />
+                    <x-icon class="fa-solid fa-sliders" />
                     <span>{{ __('entities/permissions.share.advanced') }}</span>
-                    <i class="fa-regular text-2xs" :class="showAdvanced ? 'fa-chevron-up' : 'fa-chevron-down'" aria-hidden="true"></i>
+                    <i class="fa-solid text-2xs" :class="showAdvanced ? 'fa-chevron-up' : 'fa-chevron-down'" aria-hidden="true"></i>
                 </button>
             </div>
         </div>

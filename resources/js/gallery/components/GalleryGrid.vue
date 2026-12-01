@@ -1,6 +1,6 @@
 <template>
     <div v-if="files.length === 0" class="bg-base-100 rounded-xl p-10 text-center flex flex-col items-center gap-2 text-neutral-content shadow-sm">
-        <i class="fa-regular fa-images text-4xl opacity-60" aria-hidden="true"></i>
+        <i class="fa-solid fa-images text-4xl opacity-60" aria-hidden="true"></i>
         <p class="text-base font-medium text-base-content">
             {{ hasFilters ? trans('empty_filtered') : trans('empty_title') }}
         </p>

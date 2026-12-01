@@ -62,7 +62,7 @@
             class="btn2 btn-sm {{ $isDefault ? 'btn-primary' : 'btn-ghost' }}"
             title="{{ __('Default status for new entries') }}"
         >
-            <i data-status-default-icon class="{{ $isDefault ? 'fa-solid fa-star' : 'fa-regular fa-star' }}" aria-hidden="true"></i>
+            <i data-status-default-icon class="{{ $isDefault ? 'fa-solid fa-star' : 'fa-solid fa-star' }}" aria-hidden="true"></i>
             <span>{{ __('Default status') }}</span>
         </button>
 
@@ -73,10 +73,10 @@
         @endif
 
         <button type="button" class="btn2 btn-ghost btn-sm btn-square" data-status-up aria-label="{{ __('Move up') }}" title="{{ __('Move up') }}">
-            <x-icon class="fa-regular fa-arrow-up" />
+            <x-icon class="fa-solid fa-arrow-up" />
         </button>
         <button type="button" class="btn2 btn-ghost btn-sm btn-square" data-status-down aria-label="{{ __('Move down') }}" title="{{ __('Move down') }}">
-            <x-icon class="fa-regular fa-arrow-down" />
+            <x-icon class="fa-solid fa-arrow-down" />
         </button>
 
         @if (!empty($rowId) && isset($entityType))
@@ -86,7 +86,7 @@
                 aria-label="{{ __('Delete status') }}"
                 title="{{ __('Delete status') }}"
             >
-                <x-icon class="fa-regular fa-trash-can" />
+                <x-icon class="fa-solid fa-trash-can" />
             </a>
         @else
             <button
@@ -96,7 +96,7 @@
                 aria-label="{{ __('Remove') }}"
                 title="{{ __('Remove') }}"
             >
-                <x-icon class="fa-regular fa-trash-can" />
+                <x-icon class="fa-solid fa-trash-can" />
             </button>
         @endif
     </div>

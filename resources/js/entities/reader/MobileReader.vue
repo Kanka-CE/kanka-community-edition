@@ -36,7 +36,7 @@
             <header class="flex items-center justify-between gap-4 p-4 md:p-6">
                 <h2 :id="`${dialogId}-title`" class="text-lg font-normal">{{ labels.details }}</h2>
                 <button type="button" class="text-2xl opacity-60 hover:opacity-100 hover:bg-base-200 focus:bg-base-200 cursor-pointer size-11 flex items-center justify-center rounded-lg" :aria-label="labels.close" @click="closeDetails()">
-                    <i class="fa-regular fa-xmark" aria-hidden="true"></i>
+                    <i class="fa-solid fa-xmark" aria-hidden="true"></i>
                 </button>
             </header>
             <article ref="sheetBody" class="py-4 px-4 md:px-6"></article>

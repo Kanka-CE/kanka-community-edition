@@ -24,7 +24,7 @@
                 aria-label="{{ __('crud.create') }}"
                 class="flex-none size-10 bg-base-100 hover:bg-primary hover:text-primary-content text-base-content rounded-[var(--sidebar-radius)] inline-flex items-center justify-center transition-colors"
             >
-                <x-icon class="fa-regular fa-plus" />
+                <x-icon class="fa-solid fa-plus" />
             </a>
         @endif
     </div>

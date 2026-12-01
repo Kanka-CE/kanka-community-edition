@@ -59,7 +59,7 @@
                                 {{ trans.edit }}
                             </button>
                             <button type="button" :class="actionClass" @click="copy">
-                                <i class="fa-regular fa-copy w-4 shrink-0 text-center" aria-hidden="true"></i>
+                                <i class="fa-solid fa-copy w-4 shrink-0 text-center" aria-hidden="true"></i>
                                 {{ trans.copy }}
                             </button>
                             <button v-if="canDelete" type="button" :class="actionClass" :disabled="busy" @click="confirmDelete">

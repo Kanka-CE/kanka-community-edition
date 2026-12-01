@@ -90,11 +90,11 @@ class LayoutService
         }
 
         foreach ([
-            'dashboard' => ['sidebar.dashboard', 'fa-duotone fa-house', 'dashboard', null],
-            'gallery' => ['sidebar.gallery', 'fa-duotone fa-images', 'gallery', 'gallery'],
-            'relations' => ['sidebar.relations', 'fa-duotone fa-circle-nodes', 'relations.index', 'relations'],
-            'history' => ['sidebar.recent', 'fa-duotone fa-clock-rotate-left', 'history.index', 'recover'],
-            'settings' => ['sidebar.settings', 'fa-duotone fa-cog', 'overview', null],
+            'dashboard' => ['sidebar.dashboard', 'fa-solid fa-house', 'dashboard', null],
+            'gallery' => ['sidebar.gallery', 'fa-solid fa-images', 'gallery', 'gallery'],
+            'relations' => ['sidebar.relations', 'fa-solid fa-circle-nodes', 'relations.index', 'relations'],
+            'history' => ['sidebar.recent', 'fa-solid fa-clock-rotate-left', 'history.index', 'recover'],
+            'settings' => ['sidebar.settings', 'fa-solid fa-cog', 'overview', null],
         ] as $key => [$label, $icon, $route, $permission]) {
             $id = 'system:' . $key;
             $this->catalog[$id] = compact('id', 'icon', 'permission') + [

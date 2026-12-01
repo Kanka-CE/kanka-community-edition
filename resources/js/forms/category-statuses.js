@@ -1,7 +1,7 @@
 import Sortable from 'sortablejs';
 
 const MAX_STATUSES = 10;
-const ICON_PATTERN = /^(?:(?:fa-regular|fa-solid|fa-light|fa-thin|fa-duotone|fa-brands) )?fa-[a-z0-9-]+$/;
+const ICON_PATTERN = /^(?:(?:fa-solid|fa-solid|fa-light|fa-thin|fa-solid|fa-brands) )?fa-[a-z0-9-]+$/;
 
 const toggleClass = (el, className, force) => {
     if (!el || !el.classList) return;
@@ -71,7 +71,7 @@ export function initCategoryStatuses(form, deps = {}) {
                 toggleClass(defaultButton, 'btn-ghost', !isDefault);
             }
             if (defaultIcon) {
-                defaultIcon.className = isDefault ? 'fa-solid fa-star' : 'fa-regular fa-star';
+                defaultIcon.className = isDefault ? 'fa-solid fa-star' : 'fa-solid fa-star';
             }
 
             const up = row.querySelector('[data-status-up]');
@@ -89,11 +89,11 @@ export function initCategoryStatuses(form, deps = {}) {
             const iconError = row.querySelector('[data-status-icon-error]');
 
             if (icon === '') {
-                if (preview) preview.className = 'fa-regular fa-icons opacity-30';
+                if (preview) preview.className = 'fa-solid fa-icons opacity-30';
                 toggleClass(previewBox, 'border-error', false);
                 toggleClass(iconError, 'hidden', true);
             } else if (ICON_PATTERN.test(icon)) {
-                if (preview) preview.className = icon.includes(' ') ? icon : `fa-regular ${icon}`;
+                if (preview) preview.className = icon.includes(' ') ? icon : `fa-solid ${icon}`;
                 toggleClass(previewBox, 'border-error', false);
                 toggleClass(iconError, 'hidden', true);
             } else {

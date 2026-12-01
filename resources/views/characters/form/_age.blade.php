@@ -5,7 +5,7 @@
         @if (!empty($dateRows) && ($dateCalendars->isNotEmpty() || collect($dateRows)->contains('editable', false)))
             <x-slot name="action">
                 <button type="button" class="text-link text-xs flex items-center gap-1 cursor-pointer" @click="showDates = !showDates; if (showDates) $nextTick(() => document.getElementById('entry-calendar-dates')?.scrollIntoView({ behavior: 'smooth', block: 'nearest' }))" :aria-expanded="showDates" aria-controls="entry-calendar-dates">
-                    <x-icon class="fa-regular fa-calendar" />
+                    <x-icon class="fa-solid fa-calendar" />
                     {{ __('entries/workspace.dates.action') }}
                 </button>
             </x-slot>

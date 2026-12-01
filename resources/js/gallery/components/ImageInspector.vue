@@ -7,11 +7,11 @@
             <!-- Header -->
             <div class="flex items-center justify-between gap-2 px-4 py-3 shrink-0">
                 <div class="flex items-center gap-2 min-w-0">
-                    <i v-if="saving" class="fa-solid fa-spinner fa-spin text-primary text-xs" aria-label="Saving"></i>
-                    <i v-else class="fa-regular fa-clipboard text-neutral-content text-xs" aria-hidden="true"></i>
+                    <i v-if="saving" class="fa-solid fa-spinner fa-spinner text-primary text-xs" aria-label="Saving"></i>
+                    <i v-else class="fa-solid fa-clipboard text-neutral-content text-xs" aria-hidden="true"></i>
                     <span class="text-xs font-semibold uppercase tracking-wide">{{ trans('details') }}</span>
                     <span v-if="saved" class="text-xs text-success flex items-center gap-1 ml-1">
-                        <i class="fa-regular fa-check-double" aria-hidden="true"></i>
+                        <i class="fa-solid fa-check-double" aria-hidden="true"></i>
                         {{ trans('saved') }}
                     </span>
                     <span v-if="saveError" class="text-xs text-error-content ml-1">{{ saveError }}</span>
@@ -31,7 +31,7 @@
                         class="w-full max-h-56 object-contain mx-auto"
                     />
                     <div class="absolute bottom-2 right-2 px-2 py-1 rounded-lg bg-black/60 text-white text-xs opacity-80 group-hover:opacity-100">
-                        <i class="fa-regular fa-magnifying-glass-plus mr-1" aria-hidden="true"></i>
+                        <i class="fa-solid fa-magnifying-glass-plus mr-1" aria-hidden="true"></i>
                         {{ file.width && file.height ? `${file.width} × ${file.height}` : '' }}
                     </div>
                 </div>
@@ -41,7 +41,7 @@
                         {{ trans('font_sample') }}
                     </div>
                     <button type="button" class="btn2 btn-default btn-xs self-center" @click="copyFontCss">
-                        <i class="fa-regular fa-code" aria-hidden="true"></i>
+                        <i class="fa-solid fa-code" aria-hidden="true"></i>
                         <span>{{ trans('font_copy_css') }}</span>
                     </button>
                 </div>
@@ -49,23 +49,23 @@
                 <!-- Quick Actions -->
                 <div v-if="!file.is_folder" class="flex flex-wrap gap-1.5">
                     <button type="button" class="btn2 btn-default btn-xs" @click="$emit('copy-url', file)">
-                        <i class="fa-regular fa-link" aria-hidden="true"></i>
+                        <i class="fa-solid fa-link" aria-hidden="true"></i>
                         <span>{{ trans('copy_url') }}</span>
                     </button>
                     <button type="button" class="btn2 btn-default btn-xs" @click="$emit('copy-admin-link', file)">
-                        <i class="fa-regular fa-share-nodes" aria-hidden="true"></i>
+                        <i class="fa-solid fa-share-nodes" aria-hidden="true"></i>
                         <span>{{ trans('copy_admin_link') }}</span>
                     </button>
                     <a :href="file.link" :download="file.name" class="btn2 btn-default btn-xs">
-                        <i class="fa-regular fa-download" aria-hidden="true"></i>
+                        <i class="fa-solid fa-download" aria-hidden="true"></i>
                         <span>{{ trans('download') }}</span>
                     </a>
                     <button v-if="file.can_edit && !file.is_font && !file.is_svg" type="button" class="btn2 btn-default btn-xs" @click="$emit('focus', file)">
-                        <i class="fa-regular fa-bullseye" aria-hidden="true"></i>
+                        <i class="fa-solid fa-bullseye" aria-hidden="true"></i>
                         <span>{{ trans('focus_point') }}</span>
                     </button>
                     <button v-if="file.can_edit" type="button" class="btn2 btn-default btn-xs" :disabled="replacing" @click="replaceInputRef?.click()">
-                        <i :class="replacing ? 'fa-solid fa-spinner fa-spin' : 'fa-regular fa-arrows-rotate'" aria-hidden="true"></i>
+                        <i :class="replacing ? 'fa-solid fa-spinner fa-spinner' : 'fa-solid fa-arrows-rotate'" aria-hidden="true"></i>
                         <span>{{ trans('replace_file') }}</span>
                     </button>
                     <input ref="replaceInputRef" type="file" accept="image/*, .svg, .woff2" class="hidden" @change="onReplaceSelected" />
@@ -137,12 +137,12 @@
                 <!-- Categorized Used In -->
                 <div v-if="!file.is_folder" class="flex flex-col gap-2 bg-base-200/50 rounded-xl p-3">
                     <div class="text-xs font-semibold uppercase tracking-wide text-neutral-content flex items-center gap-1.5">
-                        <i class="fa-regular fa-cubes" aria-hidden="true"></i>
+                        <i class="fa-solid fa-cubes" aria-hidden="true"></i>
                         <span>{{ trans('used_in') }}</span>
                     </div>
 
                     <div v-if="loadingDetails" class="py-2 text-xs text-neutral-content flex items-center gap-2">
-                        <i class="fa-solid fa-spinner fa-spin" aria-hidden="true"></i>
+                        <i class="fa-solid fa-spinner fa-spinner" aria-hidden="true"></i>
                         <span>{{ trans('checking_usage') }}</span>
                     </div>
 
@@ -207,7 +207,7 @@
                 </a>
                 <span v-else></span>
                 <button v-if="file.can_edit" type="button" class="btn2 btn-error btn-sm" @click="$emit('delete', file)">
-                    <i class="fa-regular fa-trash-can" aria-hidden="true"></i>
+                    <i class="fa-solid fa-trash-can" aria-hidden="true"></i>
                     <span>{{ trans('delete') }}</span>
                 </button>
             </div>

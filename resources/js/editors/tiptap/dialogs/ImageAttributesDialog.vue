@@ -158,7 +158,7 @@ defineExpose({ open, close })
             <div class="flex items-center justify-between p-4">
                 <h2 class="text-base font-semibold">{{ t('image_attributes_title', 'Image Attributes') }}</h2>
                 <button type="button" @click="close" class="btn2 btn-ghost btn-sm" :aria-label="t('cancel', 'Cancel')">
-                    <i class="fa-regular fa-times" aria-hidden="true"></i>
+                    <i class="fa-solid fa-times" aria-hidden="true"></i>
                 </button>
             </div>
 
@@ -235,7 +235,7 @@ defineExpose({ open, close })
                             :title="t('keep_aspect_ratio', 'Keep aspect ratio')"
                             :aria-pressed="lockAspectRatio"
                         >
-                            <i class="fa-regular" :class="lockAspectRatio ? 'fa-lock' : 'fa-lock-open'" aria-hidden="true"></i>
+                            <i class="fa-solid" :class="lockAspectRatio ? 'fa-lock' : 'fa-lock-open'" aria-hidden="true"></i>
                         </button>
                         <button
                             type="button"
@@ -243,7 +243,7 @@ defineExpose({ open, close })
                             class="btn2 btn-default btn-sm"
                             :title="t('reset_width', 'Reset size')"
                         >
-                            <i class="fa-regular fa-undo" aria-hidden="true"></i>
+                            <i class="fa-solid fa-undo" aria-hidden="true"></i>
                         </button>
                     </div>
                 </div>

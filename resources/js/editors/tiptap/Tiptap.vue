@@ -598,7 +598,7 @@
                         :class="buttonClass(false)"
                         :title="t('show_toolbar', 'Show toolbar')"
                     >
-                        <i class="fa-regular fa-toolbox text-xs" :aria-label="t('show_toolbar', 'Show toolbar')" />
+                        <i class="fa-solid fa-toolbox text-xs" :aria-label="t('show_toolbar', 'Show toolbar')" />
                     </button>
                     <button
                         type="button"
@@ -606,7 +606,7 @@
                         :class="buttonClass(false)"
                         :title="t('source_mode', 'Source Mode')"
                     >
-                        <i class="fa-regular fa-code text-xs" :aria-label="t('source_mode', 'Source Mode')" />
+                        <i class="fa-solid fa-code text-xs" :aria-label="t('source_mode', 'Source Mode')" />
                     </button>
                     <button
                         type="button"
@@ -615,7 +615,7 @@
                         :title="isFullscreen ? t('exit_fullscreen', 'Exit fullscreen') : t('fullscreen', 'Fullscreen')"
                     >
                         <i
-                            class="fa-regular text-xs"
+                            class="fa-solid text-xs"
                             :class="isFullscreen ? 'fa-compress' : 'fa-expand'"
                             :aria-label="isFullscreen ? t('exit_fullscreen', 'Exit fullscreen') : t('fullscreen', 'Fullscreen')"
                         />
